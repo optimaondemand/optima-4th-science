@@ -277,6 +277,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Make the Steel-Bin Proof",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-28-2-vr",
+   "parts": [
+    {
+     "label": "🥅 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Make the steel-bin proof",
+     "col": "#7A5BB5",
+     "rows": [
+      [
+       "🧲",
+       "Test the haul with a magnet"
+      ],
+      [
+       "🗑️",
+       "Steel bin (Crate) vs not-steel (Barrel)"
+      ],
+      [
+       "📋",
+       "Write the data table as proof"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of the steel bin + table",
+     "col": "#2F7A55",
+     "body": "Snap the steel bin and your data table, then submit it to the 28.02 VR assignment."
+    }
+   ],
+   "script": "It’s Dr. Priya Nair. The pond haul is at the recycling center, and Dana won’t fill the steel bin until we prove which items are magnetic steel. A magnet only pulls iron and steel — not every metal, and not every shiny thing.\n\n[ON SCREEN: Your mission]\nGo to Old Town and set up a sorting bench: the haul, a crate for the steel bin and a barrel for the rest. Test each piece, and sort the magnetic ones into the steel bin.\n\n[ON SCREEN: Turn it in]\nWrite a data table with a check for what stuck and an X for what didn’t — that’s the proof. The shiny stainless spoon stays down; the “tin” can is really steel and sticks. Take a photo and submit it. No headset today? Lower the magnet on the page instead."
   }
  },
  "pics": {
