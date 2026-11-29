@@ -14333,6 +14333,31 @@
     if (!ok) FAILED.push('claimstamp: no solve box');
   }
 
+
+  /* ---------- Year-end Slide Studio (30.02): reuses the proven Park Slide Studio engine (assets/sparkle/wf-studio.js) from
+     G3 32.02. Students pick a topic, build 6 slides from a bank of public-domain photos (or upload), record their voice per
+     slide, present with a timer, and download a real .pptx (or .mp4). DATA in D.studio; the engine reads window.WL_DATA.studio. */
+  function buildStudio() {
+    var ST = D.studio; if (!ST) return;
+    var tab = document.getElementById('tab-assignment'); if (!tab) { FAILED.push('studio: no assignment tab'); return; }
+    var body = tab.querySelector('.act-body') || tab;
+    if (document.getElementById('wl-studio')) return;
+    var base = (D.paths && D.paths.sparkle) || 'assets/sparkle/';
+    window.WL_DATA = window.WL_DATA || {};
+    window.WL_DATA.id = D.prefix || D.manifestKey || D.lesson;
+    window.WL_DATA.lesson = D.lesson;
+    window.WL_DATA.studio = ST;
+    window.WF_IMG = window.WF_IMG || {}; var IM = ST.img || {}; for (var k in IM) window.WF_IMG[k] = IM[k];
+    window.WL4 = window.WL4 || { refresh: function () {} };
+    var wrap = fsOnly(el('div', 'fs-studio-wrap'));
+    wrap.innerHTML = '<h3 style="font-size:22px;color:#0E1C42;font-weight:900;margin:22px 0 6px;">' + esc(ST.heading || 'Your Year-End Presentation') + '</h3>' +
+      (ST.lede ? '<p style="font-size:15px;color:#5A4D3E;line-height:1.6;margin:0 0 10px;">' + esc(ST.lede) + '</p>' : '') +
+      '<div id="m-studio"><div id="wl-studio" class="wl-studio-stage"></div></div>';
+    body.appendChild(wrap);
+    if (!document.querySelector('link[data-fs-studio]')) { var lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = base + 'wf-studio.css'; lk.setAttribute('data-fs-studio', '1'); document.head.appendChild(lk); }
+    if (!document.querySelector('script[data-fs-studio]')) { var sc = document.createElement('script'); sc.src = base + 'wf-studio.js'; sc.setAttribute('data-fs-studio', '1'); document.body.appendChild(sc); }
+  }
+
   /* ================= Week 30.02 "The Ribbon Judge" — five new modules (Dr. Priya Nair, chemical change / SC.4.P.9.1) ================= */
 
   /* ---------- Warm-Up (Clue 1): "Two boxes, one question" — flip-and-pair memory. Flip a BEFORE and an AFTER; a match locks. Then for every matched pair, tap
@@ -15841,6 +15866,7 @@
     guard('detector', buildDetector);
     guard('judgeshow', buildJudgeshow);
     guard('ribbon', buildRibbon);
+    guard('studio', buildStudio);
     guard('starchart', buildStarchart);
     guard('fold', foldExtras);
     guard('helpers', buildHelpers);

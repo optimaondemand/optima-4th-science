@@ -124,6 +124,10 @@ fx('cut', 'lean: answers are typed on the page, so one way to turn in (this also
    r'Submit your work however works best for you:<br/><br/>.*?(?=\s*</div>\s*</div>)',
    'Download your field journal (it has your answers and your sketch) and upload it to the Canvas assignment. Or copy your Gathered Answers (above) into Canvas.', True)
 
+fx('fix', 'add a checklist line for the year-end presentation (the slide studio)',
+   '<div style="background:#FFF7EE;border:2px solid #F0DCC4;border-radius:14px;padding:14px 18px;">\n            <div style="font-size:13px;color:#C7922C;text-transform:uppercase;letter-spacing:0.5px;font-weight:800;margin-bottom:8px;">📎 How to Submit</div>',
+   '<div class="checklist-item" onclick="this.classList.toggle(\'checked\')" style="display:flex;align-items:flex-start;gap:10px;padding:10px 14px;background:#FAFAF6;border:1.5px solid #E8DDD2;border-radius:12px;margin-bottom:16px;cursor:pointer;transition:background .2s,border-color .2s;user-select:none;">\n            <span class="check-icon" style="font-size:20px;flex-shrink:0;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:8px;border:2px solid #D0C8BE;background:#fff;transition:all .2s;">☐</span>\n            <span style="font-size:16px;color:#2B1D12;line-height:1.55;"><strong>Presentation:</strong> I built my 6 slides, added my voice, and downloaded my presentation to turn in.</span>\n          </div>\n\n          <div style="background:#FFF7EE;border:2px solid #F0DCC4;border-radius:14px;padding:14px 18px;">\n            <div style="font-size:13px;color:#C7922C;text-transform:uppercase;letter-spacing:0.5px;font-weight:800;margin-bottom:8px;">📎 How to Submit</div>')
+
 # ---------------------------------------------------------------- the story / DATA
 PRIYA = O['crew']['priya']
 D = {
@@ -352,6 +356,88 @@ D = {
         {'id': 'sw-circle', 'type': 'swap', 'find': {'sel': '.card-head-title', 'text': 'Revisit Our Key Question'}, 'swap': ['Revisit Our Key Question', 'Back to the Big Question']},
     ],
 }
+STUDIO_IMG = {
+    'satellite': 'images/18-02-florida-satellite.jpg',
+    'liftoff': 'images/18-02-liftoff.jpg',
+    'launch': 'images/18-02-launch.jpg',
+    'chrysalis': 'images/14-01-monarch-chrysalis.jpg',
+    'heattile': 'images/27-02-heat-tile-oven.jpg',
+    'libertycopper': 'images/29-01-liberty-copper-face.jpg',
+    'libertygreen': 'images/29-01-liberty-green.jpg',
+}
+# only public-domain / CC0 images here, so the “(public domain)” caption the engine writes into the .pptx is accurate
+PHOTOS = [
+    {'img': 'satellite', 'cap': 'Florida from space (NASA)', 'tag': 'place'},
+    {'img': 'chrysalis', 'cap': 'A monarch chrysalis (NPS)', 'tag': 'big'},
+    {'img': 'liftoff', 'cap': 'A rocket lifting off on fire and smoke (NASA)', 'tag': 'ex1'},
+    {'img': 'launch', 'cap': 'A space shuttle climbing on a bright flame (NASA)', 'tag': 'ex2'},
+    {'img': 'libertycopper', 'cap': 'Shiny copper, new and bright (public domain)', 'tag': 'ex1'},
+    {'img': 'libertygreen', 'cap': 'The Statue of Liberty, turned green — a new substance (CC0)', 'tag': 'ex2'},
+    {'img': 'heattile', 'cap': 'A NASA heat-shield tile (NASA)', 'tag': 'why'},
+]
+CR = [
+    {'k': 'place', 'icon': '🎬', 'name': 'Title slide', 'short': 'Title', 'ask': 'Add a title line for your presentation.', 'hint': 'A short line under your topic, like “What I learned this year.”', 'starter': 'My presentation is about {name}.'},
+    {'k': 'big', 'icon': '💡', 'name': 'The big idea', 'short': 'Big idea', 'ask': 'What is the main science idea, in one sentence?', 'hint': 'One clear sentence a friend could understand.'},
+    {'k': 'ex1', 'icon': '🔎', 'name': 'My first example', 'short': 'Example 1', 'ask': 'Give one clear example, with a detail.', 'hint': 'Name a real thing and tell one detail about it.'},
+    {'k': 'ex2', 'icon': '🧪', 'name': 'My evidence', 'short': 'Evidence', 'ask': 'Add a second example or a piece of evidence.', 'hint': 'Add a number, a name, or a “because.”'},
+    {'k': 'why', 'icon': '⭐', 'name': 'Why it matters', 'short': 'Why', 'ask': 'Why does this matter, or what surprised you?', 'hint': 'Tell why it is cool or important to you.'},
+    {'k': 'end', 'icon': '❓', 'name': 'My big question', 'short': 'Question', 'ask': 'Finish with a question you still have.', 'hint': 'One thing you want to explore in 5th grade.'},
+]
+NOTES_YEAR = {
+    'place': ['Name your presentation. Try “My Year as a Scientist.”', 'Put your own name on this slide as the presenter.'],
+    'big': ['Think about the whole year: energy, sound, motion, matter, magnets, changes.', 'Pick the ONE idea you most want to teach.'],
+    'ex1': ['Pick a favorite lesson or investigation.', 'Name a real thing you studied and one detail.'],
+    'ex2': ['Add a fact, a number, or a “because.”', 'What evidence did you collect this year?'],
+    'why': ['What surprised you most this year?', 'Why does this science matter in real life?'],
+    'end': ['Real scientists never run out of questions.', 'What do you want to explore next year?'],
+}
+NOTES_CHANGE = {
+    'place': ['Name your presentation, like “A Chemical Change I Can Explain.”', 'Pick ONE chemical change: rusting, burning, cooking, or rotting.'],
+    'big': ['A chemical change makes one or more NEW substances.', 'Say what change you will explain.'],
+    'ex1': ['Name the starting material and what it became.', 'Example: shiny iron becomes reddish-brown rust.'],
+    'ex2': ['Name TWO pieces of evidence (color, gas, smoke, heat, smell).', 'Add a “because” to show your thinking.'],
+    'why': ['How is this change different from a physical change?', 'Why is it a NEW material, not just a new shape?'],
+    'end': ['What chemical change do you still wonder about?', 'Where have you seen one at home?'],
+}
+D['studio'] = {
+    'heading': '🎬 Your Year-End Presentation',
+    'lede': 'Build a short slide show, add your own voice, and present it. Pick a topic, make 6 slides, then download a real PowerPoint (or a video) to turn in on Canvas.',
+    'lib': 'assets/sparkle/lib/pptxgen.bundle.js',
+    'words': 30, 'minWords': 5, 'minutes': 2, 'maxRecord': 30,
+    'deckKicker': 'My year-end science presentation',
+    'steps': ['Pick a topic', 'Build 6 slides', 'Practice', 'Download'],
+    'pickLead': 'Step 1: Pick what you want to present. Each topic has its own bank of real, public-domain photos (or upload your own).',
+    'notesLead': '📒 Idea notes for {park}',
+    'notesTip': 'These are just ideas. Say it in your own words.',
+    'img': STUDIO_IMG,
+    'criteria': CR,
+    'intro': {
+        'title': 'What makes a good slide?',
+        'points': ['One big idea on each slide.', 'A few words, not a paragraph. Your voice tells the rest.',
+                   'A picture that matches your words.', 'Your own voice, so it sounds like you.'],
+        'img': 'libertygreen', 'imgCap': 'The Statue of Liberty turned green',
+        'good': {'kicker': '⚗️ A chemical change', 'text': 'Copper turns green over many years. The green is a new substance called patina.', 'why': '✅ Strong: one clear idea, a real example, and a picture.'},
+        'bad': {'kicker': 'Changes', 'text': 'Things change. It is cool. There are lots of changes everywhere and stuff happens.', 'why': '🚫 Weak: no real example, no detail, and no picture.'},
+        'go': 'Got it — let me build my slides'},
+    'tips': {
+        'title': 'Present like a scientist',
+        'items': ['Face your audience, not the screen.', 'Point to your picture when you talk about it.',
+                  'Say one or two sentences per slide, slowly and clearly.', 'End with your question. Real scientists always have one.'],
+        'who': 'You have 2 minutes. That is plenty if you keep each slide short.',
+        'go': "I'm ready — present"},
+    'teacher': [{'id': 'ans-1', 'label': 'Part B · Question 1'}, {'id': 'ans-3', 'label': 'Part B · Question 2'}, {'id': 'cer-4', 'label': 'Use Your Evidence (CER)'}],
+    'parks': [
+        {'k': 'year', 'name': 'My Year as a Scientist', 'short': 'my year', 'state': 'Florida', 'color': '#2D6A4F',
+         'cover': 'satellite', 'coverAlt': 'Florida from space: green land, white clouds and blue sea',
+         'names': ['energy', 'sound', 'wave', 'waves', 'motion', 'speed', 'matter', 'magnet', 'magnets', 'rust', 'rusting', 'chemical', 'physical', 'evidence', 'change', 'changes', 'force', 'heat', 'light', 'investigation', 'scientist', 'crayon', 'property'],
+         'photos': PHOTOS, 'notes': NOTES_YEAR},
+        {'k': 'change', 'name': 'A Chemical Change I Can Explain', 'short': 'my change', 'state': '', 'color': '#8A3F26',
+         'cover': 'libertygreen', 'coverAlt': 'The Statue of Liberty, turned green from patina',
+         'names': ['rust', 'rusting', 'burn', 'burning', 'cook', 'cooking', 'rot', 'rotting', 'gas', 'smoke', 'smell', 'color', 'evidence', 'new substance', 'chemical', 'iron oxide', 'ash', 'soot', 'patina', 'copper', 'bubble', 'fizz'],
+         'photos': PHOTOS, 'notes': NOTES_CHANGE},
+    ],
+}
+
 D['hlCoach']['practice'] = {
     'q': 'Practice: tap the 3 to 5 words that matter most in this sentence.',
     'text': 'A chemical change makes a new substance, and the evidence proves it.',

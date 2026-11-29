@@ -300,5 +300,11 @@
   "old": "Submit your work however works best for you:<br/><br/>.*?(?=\\s*</div>\\s*</div>)",
   "new": "Download your field journal (it has your answers and your sketch) and upload it to the Canvas assignment. Or copy your Gathered Answers (above) into Canvas.",
   "regex": true
+ },
+ {
+  "kind": "fix",
+  "why": "add a checklist line for the year-end presentation (the slide studio)",
+  "old": "<div style=\"background:#FFF7EE;border:2px solid #F0DCC4;border-radius:14px;padding:14px 18px;\">\n            <div style=\"font-size:13px;color:#C7922C;text-transform:uppercase;letter-spacing:0.5px;font-weight:800;margin-bottom:8px;\">📎 How to Submit</div>",
+  "new": "<div class=\"checklist-item\" onclick=\"this.classList.toggle('checked')\" style=\"display:flex;align-items:flex-start;gap:10px;padding:10px 14px;background:#FAFAF6;border:1.5px solid #E8DDD2;border-radius:12px;margin-bottom:16px;cursor:pointer;transition:background .2s,border-color .2s;user-select:none;\">\n            <span class=\"check-icon\" style=\"font-size:20px;flex-shrink:0;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:8px;border:2px solid #D0C8BE;background:#fff;transition:all .2s;\">☐</span>\n            <span style=\"font-size:16px;color:#2B1D12;line-height:1.55;\"><strong>Presentation:</strong> I built my 6 slides, added my voice, and downloaded my presentation to turn in.</span>\n          </div>\n\n          <div style=\"background:#FFF7EE;border:2px solid #F0DCC4;border-radius:14px;padding:14px 18px;\">\n            <div style=\"font-size:13px;color:#C7922C;text-transform:uppercase;letter-spacing:0.5px;font-weight:800;margin-bottom:8px;\">📎 How to Submit</div>"
  }
 ]
