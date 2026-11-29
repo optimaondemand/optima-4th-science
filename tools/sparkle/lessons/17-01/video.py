@@ -39,6 +39,10 @@ S['part2'] = {'label': 'Part 2 · the morning flyover (Clue 3)', 'length': '30�
     'script': '[ON SCREEN: Before]\nThis is Mexico Beach, a real Florida town, before Hurricane Michael.\n\n[ON SCREEN: After]\nAnd this is the same spot the next day. Drag the slider, tap each number and stamp it: land, ecosystem or people. Press Listen.'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR · Storm Night three-layer model', 'length': '40–50 s', 'want': True, 'parts': [
+    {'label': '🥽 VR Field Mission', 'tag': 'VR ACTIVITY', 'title': "Build the storm's three layers", 'col': C_BLUE, 'rows': [['🌀', 'The storm, in the middle'], ['🏖️', 'Land'], ['🌿', 'Ecosystem'], ['🏠', 'People']]},
+    {'label': '🗂 No headset?', 'tag': 'FIELD STATION', 'title': 'Help or harm?', 'col': C_GREEN, 'body': 'Sort five real Florida events: which layer did it change, and did it harm or help?'}],
+    'script': '(Hold up three fingers.) A storm changes three things: the land, the ecosystem and the people.\n\n[ON SCREEN: Build the storm’s three layers]\nThis one is in VR. Go to Deserted Isles, put the storm in the middle, then build three zones around it: the land, the ecosystem and the people. Walk it and tell the story of what the storm changed, and whether any of it helped. Then take one photo and submit it to Canvas.\n\n[ON SCREEN: Help or harm?]\nNo headset today? Sort five real Florida photos instead: pick the layer each event changed, then say if it harmed or helped. Either way, press Listen for June.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'part3', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')

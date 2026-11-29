@@ -238,6 +238,45 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR · Storm Night three-layer model",
+   "length": "40–50 s",
+   "want": true,
+   "parts": [
+    {
+     "label": "🥽 VR Field Mission",
+     "tag": "VR ACTIVITY",
+     "title": "Build the storm's three layers",
+     "col": "#2D7AA6",
+     "rows": [
+      [
+       "🌀",
+       "The storm, in the middle"
+      ],
+      [
+       "🏖️",
+       "Land"
+      ],
+      [
+       "🌿",
+       "Ecosystem"
+      ],
+      [
+       "🏠",
+       "People"
+      ]
+     ]
+    },
+    {
+     "label": "🗂 No headset?",
+     "tag": "FIELD STATION",
+     "title": "Help or harm?",
+     "col": "#2F7A55",
+     "body": "Sort five real Florida events: which layer did it change, and did it harm or help?"
+    }
+   ],
+   "script": "(Hold up three fingers.) A storm changes three things: the land, the ecosystem and the people.\n\n[ON SCREEN: Build the storm’s three layers]\nThis one is in VR. Go to Deserted Isles, put the storm in the middle, then build three zones around it: the land, the ecosystem and the people. Walk it and tell the story of what the storm changed, and whether any of it helped. Then take one photo and submit it to Canvas.\n\n[ON SCREEN: Help or harm?]\nNo headset today? Sort five real Florida photos instead: pick the layer each event changed, then say if it harmed or helped. Either way, press Listen for June."
   }
  },
  "pics": {
