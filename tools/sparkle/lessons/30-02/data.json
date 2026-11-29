@@ -350,6 +350,8 @@
     "id": "fire",
     "icon": "🪵",
     "t": "A log burning in a campfire",
+    "img": "images/30-02-campfire.jpg",
+    "alt": "A real campfire: orange flames and burning logs in a stone fire pit.",
     "on": [
      "color",
      "light",
@@ -363,6 +365,8 @@
     "id": "fizz",
     "icon": "🧪",
     "t": "Baking soda + vinegar",
+    "img": "images/30-02-fizz.jpg",
+    "alt": "A beaker of baking soda and vinegar fizzing up into white foam.",
     "on": [
      "gas",
      "heat"
@@ -381,6 +385,7 @@
   ],
   "readChem": "Chemical change: a new substance formed.",
   "readPhys": "Physical change: same material.",
+  "credit": "Campfire: Jon Sullivan, public domain · Baking soda and vinegar: katerha, CC BY 2.0 · both via Wikimedia Commons",
   "q": "How do you tell a chemical change from a physical one?",
   "opts": [
    {
@@ -442,6 +447,8 @@
     "id": "wire",
     "icon": "🟫",
     "t": "Rusted-wire sculpture",
+    "img": "images/30-02-rust.jpg",
+    "alt": "Close-up of reddish-brown rust spreading across a metal surface.",
     "verdict": "new",
     "why": "The shiny iron is gone. Rust (iron oxide) is a brand-new material.",
     "ev": [
@@ -478,6 +485,8 @@
     "id": "fizz",
     "icon": "🌋",
     "t": "Baking-soda fizz sculpture",
+    "img": "images/30-02-fizz.jpg",
+    "alt": "Baking soda and vinegar fizzing up into foam in a beaker.",
     "verdict": "new",
     "twist": true,
     "twistNote": "It looks like plain dried paste, but a new gas formed. That is chemical.",
@@ -503,6 +512,7 @@
     "miss": "The crayon and the torn paper only changed shape. Same wax, same paper."
    }
   ],
+  "credit": "Rust: C Avery, CC BY 3.0 · Baking soda and vinegar: katerha, CC BY 2.0 · both via Wikimedia Commons",
   "win": "Rust, toasting and fizzing each made a new material. The crayon and the torn paper did not. Clue 4!",
   "clue": "judgeshow"
  },
@@ -522,18 +532,27 @@
   ],
   "gallery": [
    {
-    "icon": "🟫",
+    "img": "images/30-02-rust.jpg",
+    "alt": "Reddish-brown rust spreading across a metal surface.",
     "cap": "Rust: a new reddish-brown material"
    },
    {
-    "icon": "⚫",
+    "img": "images/30-02-char.jpg",
+    "alt": "Black, charred fragments of burnt wood.",
     "cap": "Char: wood turned to black carbon"
    },
    {
-    "icon": "🟤",
+    "img": "images/30-02-toast.jpg",
+    "alt": "Two slices of browned toast.",
     "cap": "Browning: a new toasted substance"
+   },
+   {
+    "img": "images/30-02-mold.jpg",
+    "alt": "Oranges covered in blue-green mold.",
+    "cap": "Rot: mold makes new substances"
    }
   ],
+  "credit": "Rust: C Avery, CC BY 3.0 · Burnt wood fragments: National Museums Liverpool, CC BY-SA 4.0 · Toasted bread: public domain · Moldy oranges: Downtowngal, public domain · all via Wikimedia Commons",
   "awardQ": "Which entry earns the Amazing Chemistry ribbon?",
   "winnerId": "wire",
   "entries": [
@@ -1153,7 +1172,10 @@
    "chrysalis": "images/14-01-monarch-chrysalis.jpg",
    "heattile": "images/27-02-heat-tile-oven.jpg",
    "libertycopper": "images/29-01-liberty-copper-face.jpg",
-   "libertygreen": "images/29-01-liberty-green.jpg"
+   "libertygreen": "images/29-01-liberty-green.jpg",
+   "campfire": "images/30-02-campfire.jpg",
+   "toast": "images/30-02-toast.jpg",
+   "mold": "images/30-02-mold.jpg"
   },
   "criteria": [
    {
@@ -1322,6 +1344,21 @@
       "img": "heattile",
       "cap": "A NASA heat-shield tile (NASA)",
       "tag": "why"
+     },
+     {
+      "img": "campfire",
+      "cap": "Wood burning in a campfire (public domain)",
+      "tag": "ex1"
+     },
+     {
+      "img": "toast",
+      "cap": "Browned toast — bread becomes a new substance (public domain)",
+      "tag": "ex2"
+     },
+     {
+      "img": "mold",
+      "cap": "Moldy oranges — rotting makes new substances (public domain)",
+      "tag": "big"
      }
     ],
     "notes": {
@@ -1418,6 +1455,21 @@
       "img": "heattile",
       "cap": "A NASA heat-shield tile (NASA)",
       "tag": "why"
+     },
+     {
+      "img": "campfire",
+      "cap": "Wood burning in a campfire (public domain)",
+      "tag": "ex1"
+     },
+     {
+      "img": "toast",
+      "cap": "Browned toast — bread becomes a new substance (public domain)",
+      "tag": "ex2"
+     },
+     {
+      "img": "mold",
+      "cap": "Moldy oranges — rotting makes new substances (public domain)",
+      "tag": "big"
      }
     ],
     "notes": {

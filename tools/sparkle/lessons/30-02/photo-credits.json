@@ -1,0 +1,58 @@
+{
+ "rust": {
+  "file": "30-02-rust.jpg",
+  "title": "Free Texture Rusty Metal (22819585).jpeg",
+  "lic": "CC BY 3.0",
+  "artist": "C Avery",
+  "desc": "https://commons.wikimedia.org/wiki/File:Free_Texture_Rusty_Metal_(22819585).jpeg"
+ },
+ "fire": {
+  "file": "30-02-campfire.jpg",
+  "title": "Campfires burning wood pits.jpg",
+  "lic": "Public domain",
+  "artist": "Jon Sullivan",
+  "desc": "https://commons.wikimedia.org/wiki/File:Campfires_burning_wood_pits.jpg"
+ },
+ "char": {
+  "file": "30-02-char.jpg",
+  "title": "Fragments of burnt wood (FindID 592325).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "National Museums Liverpool , Hannah White, 2013-12-27 15:54:57",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fragments_of_burnt_wood_(FindID_592325).jpg"
+ },
+ "toast": {
+  "file": "30-02-toast.jpg",
+  "title": "ToastedWhiteBread.jpg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "desc": "https://commons.wikimedia.org/wiki/File:ToastedWhiteBread.jpg"
+ },
+ "mold": {
+  "file": "30-02-mold.jpg",
+  "title": "Rotten, moldy and decaying oranges.jpg",
+  "lic": "Public domain",
+  "artist": "Downtowngal",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rotten,_moldy_and_decaying_oranges.jpg"
+ },
+ "fizz": {
+  "file": "30-02-fizz.jpg",
+  "title": "Baking soda and vinegar.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "katerha",
+  "desc": "https://commons.wikimedia.org/wiki/File:Baking_soda_and_vinegar.jpg"
+ },
+ "marsh": {
+  "file": "30-02-marshmallow.jpg",
+  "title": "SAKURAKO roasts marshmallows on a stick. (13537331565).jpg",
+  "lic": "CC BY 2.0",
+  "artist": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+  "desc": "https://commons.wikimedia.org/wiki/File:SAKURAKO_roasts_marshmallows_on_a_stick._(13537331565).jpg"
+ },
+ "meltcream": {
+  "file": "30-02-icecream.jpg",
+  "title": "Cone Drip.jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Gtg935w",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cone_Drip.jpeg"
+ }
+}

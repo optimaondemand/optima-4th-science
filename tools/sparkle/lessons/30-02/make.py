@@ -130,6 +130,10 @@ fx('fix', 'add a checklist line for the year-end presentation (the slide studio)
 
 # ---------------------------------------------------------------- the story / DATA
 PRIYA = O['crew']['priya']
+CRED_DET = 'Campfire: Jon Sullivan, public domain · Baking soda and vinegar: katerha, CC BY 2.0 · both via Wikimedia Commons'
+CRED_RIB = ('Rust: C Avery, CC BY 3.0 · Burnt wood fragments: National Museums Liverpool, CC BY-SA 4.0 · '
+            'Toasted bread: public domain · Moldy oranges: Downtowngal, public domain · all via Wikimedia Commons')
+CRED_JS = 'Rust: C Avery, CC BY 3.0 · Baking soda and vinegar: katerha, CC BY 2.0 · both via Wikimedia Commons'
 D = {
     'lesson': '30.02', 'week': 30, 'day': 2, 'guide': 'priya', 'prefix': 'g4sci-30-2', 'manifestKey': '30-02',
     'paths': P['paths'], 'crew': {'priya': PRIYA},
@@ -214,13 +218,14 @@ D = {
         'lights': [{'k': 'color', 'icon': '🎨', 't': 'Color you can’t reverse'}, {'k': 'gas', 'icon': '🫧', 't': 'New gas / bubbles'},
                    {'k': 'light', 'icon': '🔥', 't': 'Smoke or light'}, {'k': 'heat', 'icon': '🌡️', 't': 'Heat'}, {'k': 'smell', 'icon': '👃', 't': 'A new smell'}],
         'cases': [
-            {'id': 'fire', 'icon': '🪵', 't': 'A log burning in a campfire', 'on': ['color', 'light', 'heat', 'smell'], 'verdict': 'chemical',
+            {'id': 'fire', 'icon': '🪵', 't': 'A log burning in a campfire', 'img': 'images/30-02-campfire.jpg', 'alt': 'A real campfire: orange flames and burning logs in a stone fire pit.', 'on': ['color', 'light', 'heat', 'smell'], 'verdict': 'chemical',
              'line': 'The wood turned to black ash, with flame, heat and a smoky smell. Four signs.'},
-            {'id': 'fizz', 'icon': '🧪', 't': 'Baking soda + vinegar', 'on': ['gas', 'heat'], 'verdict': 'chemical',
+            {'id': 'fizz', 'icon': '🧪', 't': 'Baking soda + vinegar', 'img': 'images/30-02-fizz.jpg', 'alt': 'A beaker of baking soda and vinegar fizzing up into white foam.', 'on': ['gas', 'heat'], 'verdict': 'chemical',
              'line': 'A new gas bubbled out and the cup turned cold. The fizz left a new powder. Two signs.'},
             {'id': 'melt', 'icon': '🍦', 't': 'Ice cream melting', 'on': [], 'verdict': 'physical',
              'line': 'It melted into a puddle, but it is the same ice cream. Freeze it and it comes back. Zero signs.'}],
         'readChem': 'Chemical change: a new substance formed.', 'readPhys': 'Physical change: same material.',
+        'credit': CRED_DET,
         'q': 'How do you tell a chemical change from a physical one?',
         'opts': [{'t': 'Look for the signs of a new substance. Two or more signs means a chemical change.', 'ok': True},
                  {'t': 'A chemical change is always the fastest one.', 'miss': 'Speed is not the test. Rust is slow and it is still chemical. Count the signs instead.'},
@@ -235,25 +240,31 @@ D = {
         'entries': [
             {'id': 'crayon', 'icon': '🌈', 't': 'Rainbow crayon', 'verdict': 'same', 'why': 'Melted wax that cooled into a new shape. Melt it again and it is the same wax.',
              'ev': ['Crayons melted into one slab', 'Same colors, same wax', 'You can melt it and pour it again']},
-            {'id': 'wire', 'icon': '🟫', 't': 'Rusted-wire sculpture', 'verdict': 'new', 'why': 'The shiny iron is gone. Rust (iron oxide) is a brand-new material.',
+            {'id': 'wire', 'icon': '🟫', 't': 'Rusted-wire sculpture', 'img': 'images/30-02-rust.jpg', 'alt': 'Close-up of reddish-brown rust spreading across a metal surface.', 'verdict': 'new', 'why': 'The shiny iron is gone. Rust (iron oxide) is a brand-new material.',
              'ev': ['Went in shiny silver', 'Came out reddish-brown', 'The rust won’t rub off']},
             {'id': 'marsh', 'icon': '🍢', 't': 'Toasted-marshmallow diorama', 'verdict': 'new', 'why': 'Browning is a chemical change. You can’t un-toast a marshmallow.',
              'ev': ['White marshmallows turned brown', 'A new toasted smell', 'They went crisp and can’t go back']},
             {'id': 'paper', 'icon': '🎊', 't': 'Torn-paper collage', 'verdict': 'same', 'why': 'Torn into many pieces, but every scrap is still paper. Only the shape changed.',
              'ev': ['Paper torn into pieces', 'Every piece is still paper', 'No new smell or color']},
-            {'id': 'fizz', 'icon': '🌋', 't': 'Baking-soda fizz sculpture', 'verdict': 'new', 'twist': True, 'twistNote': 'It looks like plain dried paste, but a new gas formed. That is chemical.',
+            {'id': 'fizz', 'icon': '🌋', 't': 'Baking-soda fizz sculpture', 'img': 'images/30-02-fizz.jpg', 'alt': 'Baking soda and vinegar fizzing up into foam in a beaker.', 'verdict': 'new', 'twist': True, 'twistNote': 'It looks like plain dried paste, but a new gas formed. That is chemical.',
              'ev': ['Looks like a dull white crust now', 'But it bubbled and fizzed', 'A new gas (carbon dioxide) came out']}],
         'q': 'Which entries truly made a NEW substance?',
         'opts': [{'t': 'The rusted wire, the toasted marshmallows, and the fizz sculpture.', 'ok': True},
                  {'t': 'Only the ones that look the most different.', 'miss': 'The fizz sculpture looks plain, but a new gas formed. Looks are not the test.'},
                  {'t': 'All five entries.', 'miss': 'The crayon and the torn paper only changed shape. Same wax, same paper.'}],
+        'credit': CRED_JS,
         'win': 'Rust, toasting and fizzing each made a new material. The crayon and the torn paper did not. Clue 4!', 'clue': 'judgeshow'},
     # ---- after the solve (the wow): award the ribbon + real-photo gallery
     'ribbon': {
         'after': '.fs-solve', 'lockLine': 'Crack the case first, then award the ribbon.', 'kicker': 'Case 30 · the big finish', 'title': 'Award the Amazing Chemistry ribbon',
         'why': {'icon': '🎀', 'q': 'Why does the ribbon matter?', 't': 'It goes to the one entry whose material truly became something new. That is real chemistry, not just a new shape.'},
         'todo': ['Look at the close-up evidence photos.', 'Drag the ribbon onto the true chemical change (or tap the ribbon, then the entry).'],
-        'gallery': [{'icon': '🟫', 'cap': 'Rust: a new reddish-brown material'}, {'icon': '⚫', 'cap': 'Char: wood turned to black carbon'}, {'icon': '🟤', 'cap': 'Browning: a new toasted substance'}],
+        'gallery': [
+            {'img': 'images/30-02-rust.jpg', 'alt': 'Reddish-brown rust spreading across a metal surface.', 'cap': 'Rust: a new reddish-brown material'},
+            {'img': 'images/30-02-char.jpg', 'alt': 'Black, charred fragments of burnt wood.', 'cap': 'Char: wood turned to black carbon'},
+            {'img': 'images/30-02-toast.jpg', 'alt': 'Two slices of browned toast.', 'cap': 'Browning: a new toasted substance'},
+            {'img': 'images/30-02-mold.jpg', 'alt': 'Oranges covered in blue-green mold.', 'cap': 'Rot: mold makes new substances'}],
+        'credit': CRED_RIB,
         'awardQ': 'Which entry earns the Amazing Chemistry ribbon?',
         'winnerId': 'wire',
         'entries': [{'id': 'crayon', 'icon': '🌈', 't': 'Rainbow crayon'}, {'id': 'wire', 'icon': '🟫', 't': 'Rusted wire'},
@@ -364,6 +375,9 @@ STUDIO_IMG = {
     'heattile': 'images/27-02-heat-tile-oven.jpg',
     'libertycopper': 'images/29-01-liberty-copper-face.jpg',
     'libertygreen': 'images/29-01-liberty-green.jpg',
+    'campfire': 'images/30-02-campfire.jpg',
+    'toast': 'images/30-02-toast.jpg',
+    'mold': 'images/30-02-mold.jpg',
 }
 # only public-domain / CC0 images here, so the “(public domain)” caption the engine writes into the .pptx is accurate
 PHOTOS = [
@@ -374,6 +388,9 @@ PHOTOS = [
     {'img': 'libertycopper', 'cap': 'Shiny copper, new and bright (public domain)', 'tag': 'ex1'},
     {'img': 'libertygreen', 'cap': 'The Statue of Liberty, turned green — a new substance (CC0)', 'tag': 'ex2'},
     {'img': 'heattile', 'cap': 'A NASA heat-shield tile (NASA)', 'tag': 'why'},
+    {'img': 'campfire', 'cap': 'Wood burning in a campfire (public domain)', 'tag': 'ex1'},
+    {'img': 'toast', 'cap': 'Browned toast — bread becomes a new substance (public domain)', 'tag': 'ex2'},
+    {'img': 'mold', 'cap': 'Moldy oranges — rotting makes new substances (public domain)', 'tag': 'big'},
 ]
 CR = [
     {'k': 'place', 'icon': '🎬', 'name': 'Title slide', 'short': 'Title', 'ask': 'Add a title line for your presentation.', 'hint': 'A short line under your topic, like “What I learned this year.”', 'starter': 'My presentation is about {name}.'},
