@@ -14333,6 +14333,226 @@
     if (!ok) FAILED.push('claimstamp: no solve box');
   }
 
+  /* ================= Week 30.02 "The Ribbon Judge" — five new modules (Dr. Priya Nair, chemical change / SC.4.P.9.1) ================= */
+
+  /* ---------- Warm-Up (Clue 1): "Two boxes, one question" — flip-and-pair memory. Flip a BEFORE and an AFTER; a match locks. Then for every matched pair, tap
+     SAME STUFF or NEW STUFF. A physical change keeps the same material; a chemical change makes a new one (30.02) ----------
+     D.flippair = {afterText, kicker, title, todo[], why, matchLine, verdictQ, verdicts:[{k:'same'|'new', icon, t}],
+                   pairs:[{id, before:{icon,t}, after:{icon,t,img,alt}, kind:'same'|'new', line}], q, opts, win, clue}. Classes fs-fp-*. */
+  function buildFlippair() {
+    var P = D.flippair; if (!P) return;
+    var at = anchorP(P.afterText); if (!at) { FAILED.push('flippair anchor text not found'); return; }
+    var g = gameShell(P.kicker || 'Warm-Up game', P.title, P.todo, P.why); g.dataset.mod = 'flippair';
+    var st = loadJ('flippair', { matched: {}, verd: {} });
+    var board = el('div', 'fs-fp-board'), note = el('div', 'fs-hs-card fs-fp-note', '<em>' + esc(P.matchLine || 'Flip two cards to find a before and its after.') + '</em>');
+    var vwrap = el('div', 'fs-fp-verd'), miss = el('div', 'fs-miss'), qh = el('div'), win = el('div', 'fs-win');
+    [board, note, vwrap, miss, qh, win].forEach(function (e) { g.appendChild(e); });
+    // build the deck once (shuffled), remembered so a reload keeps the layout
+    var order = st.order;
+    if (!order) { var deck = []; P.pairs.forEach(function (p) { deck.push({ id: p.id, side: 'b' }); deck.push({ id: p.id, side: 'a' }); }); order = shuffle(deck); st.order = order; saveJ('flippair', st); }
+    function face(card) { var p = P.pairs.filter(function (x) { return x.id === card.id; })[0], s = card.side === 'b' ? p.before : p.after;
+      return '<span class="fs-fp-ic">' + (s.img ? '<img alt="' + esc(s.alt || s.t) + '" src="' + esc(s.img) + '">' : s.icon) + '</span><small>' + esc(s.t) + '</small><em class="fs-fp-side">' + (card.side === 'b' ? 'before' : 'after') + '</em>'; }
+    var flipped = [];
+    function paint() {
+      board.innerHTML = order.map(function (card, i) {
+        var done = st.matched[card.id], up = done || flipped.indexOf(i) > -1;
+        return '<button type="button" class="fs-fp-card' + (up ? ' up' : '') + (done ? ' done' : '') + '" data-i="' + i + '" aria-label="' + (up ? 'card' : 'face-down card, tap to flip') + '">' +
+          (up ? face(card) : '<span class="fs-fp-q">?</span>') + '</button>';
+      }).join('');
+      $$('.fs-fp-card', board).forEach(function (b) { b.addEventListener('click', function () { flip(+b.dataset.i); }); });
+      var allM = P.pairs.every(function (p) { return st.matched[p.id]; });
+      if (allM) verdicts(); else { vwrap.innerHTML = ''; vwrap.dataset.on = ''; }
+    }
+    function flip(i) {
+      var card = order[i]; if (st.matched[card.id] || flipped.indexOf(i) > -1 || flipped.length >= 2) return;
+      ac(); SFX.blip(); flipped.push(i); paint();
+      if (flipped.length === 2) {
+        var a = order[flipped[0]], b = order[flipped[1]];
+        if (a.id === b.id && a.side !== b.side) {
+          var p = P.pairs.filter(function (x) { return x.id === a.id; })[0];
+          setTimeout(function () { st.matched[a.id] = 1; flipped = []; saveJ('flippair', st); SFX.chime();
+            note.innerHTML = '<span class="fs-hs-n">🔗</span><div>' + esc(p.line || 'A match! Now decide: same stuff, or new stuff?') + '</div>'; paint(); }, reduceMotion ? 0 : 420);
+        } else {
+          setTimeout(function () { flipped = []; SFX.thud(); note.innerHTML = '<em>Not a pair. Try two more.</em>'; paint(); }, reduceMotion ? 0 : 750);
+        }
+      }
+    }
+    function verdicts() {
+      if (vwrap.dataset.on) { done(); return; } vwrap.dataset.on = '1';
+      vwrap.innerHTML = '<div class="fs-in-k">' + esc(P.verdictQ || 'For each match, is it the same material or a new one?') + '</div>';
+      P.pairs.forEach(function (p) {
+        var row = el('div', 'fs-fp-vrow'); row.dataset.id = p.id;
+        row.innerHTML = '<span class="fs-fp-vlab">' + p.before.icon + ' ' + esc(p.before.t) + ' → ' + p.after.icon + ' ' + esc(p.after.t) + '</span>';
+        var opts = el('div', 'fs-fp-vopts');
+        P.verdicts.forEach(function (v) { var b = el('button', 'fs-in-chip fs-fp-vb' + (st.verd[p.id] === v.k ? ' on ok' : ''), '<span>' + v.icon + '</span> ' + esc(v.t)); b.type = 'button'; b.dataset.k = v.k;
+          b.addEventListener('click', function () { if (st.verd[p.id]) return;
+            if (v.k !== p.kind) { bounce(b, miss, 'Look at the two pictures again. Is the material itself different, or just the shape?'); return; }
+            ac(); SFX.pop(); miss.classList.remove('show'); st.verd[p.id] = v.k; saveJ('flippair', st); verdicts(); });
+          opts.appendChild(b); });
+        row.appendChild(opts); vwrap.appendChild(row);
+      });
+      done();
+    }
+    function done() { if (P.pairs.every(function (p) { return st.verd[p.id]; })) askOnce(qh, P.q, P.opts, 'flippair-q', win, P.win, P.clue, 'flippair', miss); }
+    paint(); placeAfter(g, at);
+  }
+
+  /* ---------- Lesson Part 1 (Clue 2): "Two-lane compare" — a physical lane and a chemical lane side by side. Press Run on each; one returns to the start, the
+     other leaves a new substance behind. Then decide which made a new material (30.02) ----------
+     D.twolane = {afterText, kicker, title, todo[], why, lanes:[{id, name, kind:'physical'|'chemical', start:{icon,t}, steps:[{icon,t,line}], badge, sum}], runBtn,
+                  bothLine, q, opts, win, clue}. Classes fs-lane-*. */
+  function buildTwolane() {
+    var T = D.twolane; if (!T) return;
+    var at = anchorP(T.afterText); if (!at) { FAILED.push('twolane anchor text not found'); return; }
+    var g = gameShell(T.kicker || 'Part 1 game', T.title, T.todo, T.why); g.dataset.mod = 'twolane';
+    var st = loadJ('twolane', { i: {} });
+    var lanes = el('div', 'fs-lane-wrap'), miss = el('div', 'fs-miss'), qh = el('div'), win = el('div', 'fs-win');
+    [lanes, miss, qh, win].forEach(function (e) { g.appendChild(e); });
+    function paint(moved) {
+      lanes.innerHTML = T.lanes.map(function (L) {
+        var at = st.i[L.id] || 0, last = L.steps.length - 1, done = at >= last;
+        var cur = at === 0 ? L.start : L.steps[at];
+        return '<div class="fs-lane' + (done ? ' done k-' + L.kind : '') + '" data-id="' + L.id + '"><div class="fs-lane-h">' + esc(L.name) + '</div>' +
+          '<div class="fs-lane-stage"><span class="fs-lane-ic' + (moved === L.id && !reduceMotion ? ' moved' : '') + '">' + cur.icon + '</span><b>' + esc(cur.t) + '</b></div>' +
+          '<div class="fs-lane-track">' + L.steps.map(function (s, i) { return '<i class="' + (i <= at ? 'on' : '') + '"></i>'; }).join('') + '</div>' +
+          '<div class="fs-hs-card fs-lane-line"><div>' + esc(at === 0 ? ('Start: ' + L.start.t) : L.steps[at].line) + '</div></div>' +
+          (done ? '<div class="fs-lane-badge b-' + L.kind + '">' + esc(L.badge) + '</div><p class="fs-lane-sum">' + esc(L.sum) + '</p>'
+                : '<button type="button" class="fs-btn fs-lane-run" data-id="' + L.id + '">' + esc(T.runBtn || '▶ Run it') + '</button>') + '</div>';
+      }).join('');
+      $$('.fs-lane-run', lanes).forEach(function (b) { b.addEventListener('click', function () { step(b.dataset.id); }); });
+      if (T.lanes.every(function (L) { return (st.i[L.id] || 0) >= L.steps.length - 1; })) askOnce(qh, T.q, T.opts, 'twolane-q', win, T.win, T.clue, 'twolane', miss);
+    }
+    function step(id) {
+      var L = T.lanes.filter(function (x) { return x.id === id; })[0]; var at = st.i[id] || 0; if (at >= L.steps.length - 1) return;
+      ac(); st.i[id] = at + 1; saveJ('twolane', st);
+      (st.i[id] >= L.steps.length - 1) ? (L.kind === 'chemical' ? SFX.crackle() : SFX.sparkle()) : SFX.pop();
+      paint(id);
+    }
+    paint(); placeAfter(g, at);
+  }
+
+  /* ---------- Lesson Part 2 (Clue 3): "Evidence detector" — run a five-light sensor over real changes. Each real clue (color you can't reverse, new gas, smoke or
+     light, heat, new smell) lights up; two or more lights means a chemical change (30.02) ----------
+     D.detector = {afterText, kicker, title, todo[], why, scanBtn, lights:[{k, icon, t}], threshold, cases:[{id, icon, t, img, alt, on:[k], verdict:'chemical'|'physical', line}],
+                   readChem, readPhys, credit, q, opts, win, clue}. Classes fs-det-*. */
+  function buildDetector() {
+    var Dt = D.detector; if (!Dt) return;
+    var at = anchorP(Dt.afterText); if (!at) { FAILED.push('detector anchor text not found'); return; }
+    var g = gameShell(Dt.kicker || 'Part 2 game', Dt.title, Dt.todo, Dt.why); g.dataset.mod = 'detector';
+    var st = loadJ('detector', { done: {} });
+    var pick = el('div', 'fs-det-cases'), panel = el('div', 'fs-det-panel'), count = el('div', 'fs-count'), miss = el('div', 'fs-miss'), qh = el('div'), win = el('div', 'fs-win');
+    [pick, panel, count, miss, qh, win].forEach(function (e) { g.appendChild(e); });
+    if (Dt.credit) g.appendChild(el('details', 'fs-credit fs-credit-fold', '<summary>📷 Photo credits</summary>' + esc(Dt.credit)));
+    var cur = null, phase = 'idle';
+    function C() { return Dt.cases.filter(function (c) { return c.id === cur; })[0]; }
+    function paintPick() {
+      pick.innerHTML = Dt.cases.map(function (c) { return '<button type="button" class="fs-in-chip fs-det-case' + (cur === c.id ? ' on' : '') + (st.done[c.id] ? ' done' : '') + '" data-id="' + c.id + '"><span>' + c.icon + '</span> ' + esc(c.t) + (st.done[c.id] ? ' ✓' : '') + '</button>'; }).join('');
+      $$('.fs-det-case', pick).forEach(function (b) { b.addEventListener('click', function () { cur = b.dataset.id; phase = 'ready'; SFX.blip(); paint(); }); });
+    }
+    function lightsHTML(show) {
+      var c = C();
+      return '<div class="fs-det-lights">' + Dt.lights.map(function (l) { var on = show && c.on.indexOf(l.k) > -1;
+        return '<div class="fs-det-light' + (on ? ' on' : (show ? ' off' : '')) + '"><span class="fs-det-bulb">' + l.icon + '</span><small>' + esc(l.t) + '</small></div>'; }).join('') + '</div>';
+    }
+    function paint() {
+      paintPick();
+      if (!cur) { panel.innerHTML = '<div class="fs-det-empty"><em>Pick a change to scan.</em></div>'; return; }
+      var c = C(), show = phase === 'scanned';
+      panel.innerHTML = '<div class="fs-det-scan"><div class="fs-det-sample' + (phase === 'scanning' ? ' scanning' : '') + '">' + (c.img ? '<img alt="' + esc(c.alt || c.t) + '" src="' + esc(c.img) + '">' : '<span class="fs-det-big">' + c.icon + '</span>') + '<b>' + esc(c.t) + '</b></div>' +
+        lightsHTML(show) + '</div>' +
+        (phase === 'ready' ? '<button type="button" class="fs-btn fs-det-go">' + esc(Dt.scanBtn || '🔦 Scan it') + '</button>' : '') +
+        (show ? '<div class="fs-hs-card flash fs-det-read"><span class="fs-hs-n">' + (c.verdict === 'chemical' ? '⚗️' : '♻️') + '</span><div><b>' + c.on.length + ' of ' + Dt.lights.length + ' signs. ' + esc(c.verdict === 'chemical' ? (Dt.readChem || 'Chemical change: a new substance formed.') : (Dt.readPhys || 'Physical change: same material.')) + '</b> ' + esc(c.line || '') + '</div></div>' : '');
+      var go = $('.fs-det-go', panel); if (go) go.addEventListener('click', function () {
+        ac(); SFX.whoosh(); phase = 'scanning'; paint();
+        setTimeout(function () { phase = 'scanned'; st.done[cur] = 1; saveJ('detector', st); SFX.chime(); paint(); after(); }, reduceMotion ? 0 : 900);
+      });
+    }
+    function after() {
+      var n = Object.keys(st.done).length; count.textContent = '🔦 ' + n + ' of ' + Dt.cases.length + ' scanned'; count.classList.toggle('ok', n === Dt.cases.length);
+      if (n === Dt.cases.length) askOnce(qh, Dt.q, Dt.opts, 'detector-q', win, Dt.win, Dt.clue, 'detector', miss);
+    }
+    paint(); after(); placeAfter(g, at);
+  }
+
+  /* ---------- Part 4 (Clue 4): "Judge the art show" — inspect each entry, read its evidence, then rule NEW SUBSTANCE or SAME STUFF. One entry fools the eye, so
+     the evidence decides, not the look. All judged correctly earns the last clue (30.02) ----------
+     D.judgeshow = {afterText, kicker, title, todo[], why, verdicts:[{k:'new'|'same', icon, t}], entries:[{id, icon, t, img, alt, ev:[t...], verdict:'new'|'same', why, twist, newsub}],
+                    credit, q, opts, win, clue}. Classes fs-js-*. */
+  function buildJudgeshow() {
+    var J = D.judgeshow; if (!J) return;
+    var at = anchorP(J.afterText); if (!at) { FAILED.push('judgeshow anchor text not found'); return; }
+    var g = gameShell(J.kicker || 'Part 4 game', J.title, J.todo, J.why); g.dataset.mod = 'judgeshow';
+    var st = loadJ('judgeshow', { v: {} });
+    var pick = el('div', 'fs-js-row'), stage = el('div', 'fs-js-stage'), count = el('div', 'fs-count'), miss = el('div', 'fs-miss'), qh = el('div'), win = el('div', 'fs-win');
+    [pick, stage, count, miss, qh, win].forEach(function (e) { g.appendChild(e); });
+    if (J.credit) g.appendChild(el('details', 'fs-credit fs-credit-fold', '<summary>📷 Photo credits</summary>' + esc(J.credit)));
+    var cur = J.entries[0].id;
+    function E() { return J.entries.filter(function (e) { return e.id === cur; })[0]; }
+    function paint() {
+      pick.innerHTML = J.entries.map(function (e) { var v = st.v[e.id];
+        return '<button type="button" class="fs-js-tab' + (cur === e.id ? ' on' : '') + (v ? ' done v-' + v : '') + '" data-id="' + e.id + '"><span>' + e.icon + '</span><small>' + esc(e.t) + '</small>' + (v ? '<em>' + (v === 'new' ? 'NEW' : 'SAME') + '</em>' : '') + '</button>'; }).join('');
+      $$('.fs-js-tab', pick).forEach(function (b) { b.addEventListener('click', function () { cur = b.dataset.id; SFX.blip(); paint(); }); });
+      var e = E(), v = st.v[e.id];
+      stage.innerHTML = '<div class="fs-js-card">' + (e.img ? '<div class="fs-js-pic"><img alt="' + esc(e.alt || e.t) + '" src="' + esc(e.img) + '"></div>' : '<div class="fs-js-pic noimg"><span>' + e.icon + '</span></div>') +
+        '<div class="fs-js-body"><b>' + e.icon + ' ' + esc(e.t) + '</b><div class="fs-in-k">What you can observe</div><ul class="fs-js-ev">' + e.ev.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
+        (v ? '<div class="fs-hs-card flash"><span class="fs-hs-n">' + (v === 'new' ? '⚗️' : '♻️') + '</span><div><b>' + (v === 'new' ? 'New substance.' : 'Same stuff.') + '</b> ' + esc(e.why) + (e.twist ? ' <b>' + esc(e.twistNote || '') + '</b>' : '') + '</div></div>'
+          : '<div class="fs-js-verd"><div class="fs-in-k">Your ruling</div>' + J.verdicts.map(function (vd) { return '<button type="button" class="fs-in-chip fs-js-vb" data-k="' + vd.k + '"><span>' + vd.icon + '</span> ' + esc(vd.t) + '</button>'; }).join('') + '</div>') +
+        '</div></div>';
+      $$('.fs-js-vb', stage).forEach(function (b) { b.addEventListener('click', function () {
+        if (st.v[e.id]) return;
+        if (b.dataset.k !== e.verdict) { bounce(b, miss, e.twist ? 'Don’t trust the look. Read the evidence list again: what does it actually say about the material?' : 'Read the evidence again. Did a brand-new material form, or is it the same stuff in a new shape?'); return; }
+        ac(); SFX.pop(); miss.classList.remove('show'); st.v[e.id] = b.dataset.k; saveJ('judgeshow', st); paint(); after();
+      }); });
+    }
+    function after() {
+      var n = J.entries.filter(function (e) { return st.v[e.id]; }).length; count.textContent = '🎨 ' + n + ' of ' + J.entries.length + ' judged'; count.classList.toggle('ok', n === J.entries.length);
+      if (n === J.entries.length) askOnce(qh, J.q, J.opts, 'judgeshow-q', win, J.win, J.clue, 'judgeshow', miss);
+    }
+    paint(); after(); placeAfter(g, at);
+  }
+
+  /* ---------- After the solve (the wow): "Award the ribbon" — a gallery of real close-up photos, then pick the entry that truly made a new substance and pin the
+     Amazing Chemistry ribbon on it (30.02) ----------
+     D.ribbon = {after, lockLine, kicker, title, todo[], why, gallery:[{img, alt, cap, icon}], awardQ, winnerId, entries:[{id, icon, t}], missAward, placed, credit, win}. Classes fs-rib-*. */
+  function buildRibbon() {
+    var Rb = D.ribbon; if (!Rb) return;
+    var g = gameShell(Rb.kicker || 'Case closed', Rb.title, Rb.todo, Rb.why); g.dataset.mod = 'ribbon';
+    var ok = afterSolve(g, Rb.after, Rb.lockLine, function (body) {
+      var st = loadJ('ribbon', { award: '' });
+      if (Rb.gallery && Rb.gallery.length) {
+        var gal = el('div', 'fs-rib-gallery'); gal.innerHTML = Rb.gallery.map(function (p) {
+          return '<figure class="fs-rib-fig">' + (p.img ? '<img alt="' + esc(p.alt || p.cap) + '" src="' + esc(p.img) + '" loading="lazy">' : '<span class="fs-rib-ic">' + (p.icon || '🔬') + '</span>') + '<figcaption>' + esc(p.cap) + '</figcaption></figure>'; }).join('');
+        body.appendChild(gal);
+      }
+      body.appendChild(el('div', 'fs-in-k', esc(Rb.awardQ || 'Which entry earns the Amazing Chemistry ribbon?')));
+      var stageWrap = el('div', 'fs-rib-stage'), ribbon = el('div', 'fs-rib-ribbon fs-dragc', '🎀 <b>Amazing Chemistry</b>'), shelf = el('div', 'fs-rib-shelf'), miss = el('div', 'fs-miss'), win = el('div', 'fs-win');
+      ribbon.setAttribute('role', 'button'); ribbon.tabIndex = 0;
+      stageWrap.appendChild(ribbon); stageWrap.appendChild(shelf);
+      [stageWrap, miss, win].forEach(function (e) { body.appendChild(e); });
+      function paint() {
+        shelf.innerHTML = Rb.entries.map(function (e) { return '<div class="fs-rib-ent' + (st.award === e.id ? ' won' : '') + '" data-id="' + e.id + '" role="button" tabindex="0"><span>' + e.icon + '</span><small>' + esc(e.t) + '</small>' + (st.award === e.id ? '<div class="fs-rib-pin">🎀</div>' : '') + '</div>'; }).join('');
+        ribbon.style.display = st.award ? 'none' : '';
+        $$('.fs-rib-ent', shelf).forEach(function (en) {
+          dragDrop(en, function () { return []; }, function () {}); // entries aren't draggable; ribbon is
+          en.addEventListener('click', function () { var sel = ribbon.classList.contains('sel'); if (sel || !st.award) award(en.dataset.id, en); });
+        });
+      }
+      function award(id, node) {
+        if (st.award) return;
+        if (id !== Rb.winnerId) { bounce(node, miss, Rb.missAward || 'Check the evidence: that one changed shape, but is it a NEW material?'); return; }
+        ac(); SFX.sparkle(); ribbon.classList.remove('sel'); miss.classList.remove('show'); st.award = id; saveJ('ribbon', st); paint();
+        winOnce(win, Rb.win, null, 'ribbon');
+      }
+      // drag the ribbon onto an entry
+      dragDrop(ribbon, function () { return $$('.fs-rib-ent', shelf); }, function (it, t) { award(t.dataset.id, t); });
+      if (Rb.credit) body.appendChild(el('details', 'fs-credit fs-credit-fold', '<summary>📷 Photo credits</summary>' + esc(Rb.credit)));
+      paint();
+      if (st.award) winOnce(win, Rb.win, null, 'ribbon');
+    });
+    if (!ok) FAILED.push('ribbon: no solve box');
+  }
+
+
   /* ---------- Tool of the Week: "Evaporating dish" — pour a liquid into the dish, warm it, and the water leaves as vapor. Weigh whatever is left behind (30.01).
      T.evapdish = {title, todo[], model, liquids:[{k, icon, t, grams, left, res}], onBtn, waitLine, weighBtn, q:{q, opts:[{t, ok, why}]}} ---------- */
   SIMS.evapdish = function (host, T) {
@@ -15616,6 +15836,11 @@
     guard('statedial', buildStatedial);
     guard('remelt', buildRemelt);
     guard('claimstamp', buildClaimstamp);
+    guard('flippair', buildFlippair);
+    guard('twolane', buildTwolane);
+    guard('detector', buildDetector);
+    guard('judgeshow', buildJudgeshow);
+    guard('ribbon', buildRibbon);
     guard('starchart', buildStarchart);
     guard('fold', foldExtras);
     guard('helpers', buildHelpers);

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" role="img" aria-label="An art-show table at dusk. The giant rainbow crayon stands beside a rust-streaked wire sculpture and a toasted-marshmallow diorama, with a blank gold ribbon waiting. One question: which one truly became something new?">
+  <defs>
+    <linearGradient id="b302sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A5A86"/><stop offset=".5" stop-color="#C98FA6"/><stop offset="1" stop-color="#F6C98E"/></linearGradient>
+    <linearGradient id="b302table" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C89A64"/><stop offset="1" stop-color="#946B3A"/></linearGradient>
+    <linearGradient id="b302cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3E7CF"/><stop offset="1" stop-color="#E4D2AE"/></linearGradient>
+    <radialGradient id="b302spot" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#FFF6DD" stop-opacity=".55"/><stop offset="1" stop-color="#FFF6DD" stop-opacity="0"/></radialGradient>
+    <linearGradient id="b302rust" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9AA0A6"/><stop offset=".5" stop-color="#B5673E"/><stop offset="1" stop-color="#8A3F26"/></linearGradient>
+    <linearGradient id="b302rib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCE08A"/><stop offset="1" stop-color="#E7A62C"/></linearGradient>
+    <style>
+      .b302-spark { animation: b302sp 5.5s ease-in-out infinite; transform-origin: center; }
+      .b302-spark2 { animation-delay: 1.8s; } .b302-spark3 { animation-delay: 3.4s; }
+      @keyframes b302sp { 0%,100% { opacity: 0; transform: scale(.6); } 50% { opacity: .9; transform: scale(1.1); } }
+      .b302-rib { animation: b302rb 6s ease-in-out infinite; transform-origin: 744px 96px; }
+      @keyframes b302rb { 0%,100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+      .b302-glow { animation: b302gl 6.5s ease-in-out infinite; }
+      @keyframes b302gl { 0%,100% { opacity: .3; } 50% { opacity: .8; } }
+      .b302-mote { animation: b302mo 9s linear infinite; }
+      @keyframes b302mo { 0% { opacity: 0; transform: translateY(8px); } 30% { opacity: .5; } 100% { opacity: 0; transform: translateY(-30px); } }
+      @media (prefers-reduced-motion: reduce) { .b302-spark, .b302-rib, .b302-glow, .b302-mote { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="920" height="200" fill="url(#b302sky)"/>
+  <rect width="920" height="200" fill="url(#b302spot)"/>
+  <!-- gentle dusk clouds -->
+  <ellipse cx="180" cy="48" rx="120" ry="20" fill="#FFFFFF" opacity=".12"/>
+  <ellipse cx="640" cy="34" rx="150" ry="18" fill="#FFFFFF" opacity=".1"/>
+
+  <!-- the table -->
+  <rect x="0" y="150" width="920" height="50" fill="url(#b302table)"/>
+  <rect x="0" y="138" width="920" height="16" rx="4" fill="url(#b302cloth)"/>
+  <rect x="0" y="150" width="920" height="4" fill="#00000022"/>
+
+  <!-- 1 · the giant rainbow crayon -->
+  <g>
+    <rect x="150" y="150" width="86" height="14" rx="7" fill="#00000018"/>
+    <g transform="translate(150 70)">
+      <rect x="6" y="0" width="74" height="80" rx="12" fill="#F3E9DA"/>
+      <rect x="6" y="10" width="74" height="12" fill="#E24B4B"/>
+      <rect x="6" y="22" width="74" height="12" fill="#F0902F"/>
+      <rect x="6" y="34" width="74" height="12" fill="#F2C438"/>
+      <rect x="6" y="46" width="74" height="12" fill="#45A05A"/>
+      <rect x="6" y="58" width="74" height="12" fill="#3E78C6"/>
+      <rect x="6" y="0" width="74" height="80" rx="12" fill="none" stroke="#B89C78" stroke-width="2"/>
+      <polygon points="6,0 80,0 43,-26" fill="#F3E9DA" stroke="#B89C78" stroke-width="2"/>
+      <rect x="38" y="-26" width="10" height="10" rx="3" fill="#C9B089"/>
+    </g>
+  </g>
+
+  <!-- 2 · the rusted-wire sculpture -->
+  <g>
+    <ellipse cx="400" cy="156" rx="46" ry="9" fill="#00000018"/>
+    <rect x="378" y="146" width="44" height="12" rx="3" fill="#6E4B2B"/>
+    <path d="M400 146 C400 120 360 120 372 96 C382 76 420 82 418 60 C416 44 392 42 392 58" fill="none" stroke="url(#b302rust)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M400 146 C400 120 360 120 372 96 C382 76 420 82 418 60 C416 44 392 42 392 58" fill="none" stroke="#8A3F26" stroke-width="9" stroke-linecap="round" stroke-dasharray="3 14" opacity=".8"/>
+    <circle cx="392" cy="58" r="6" fill="#B5673E"/>
+  </g>
+
+  <!-- 3 · the toasted-marshmallow diorama -->
+  <g>
+    <ellipse cx="565" cy="156" rx="52" ry="9" fill="#00000018"/>
+    <rect x="520" y="148" width="90" height="10" rx="3" fill="#7A5230"/>
+    <g>
+      <rect x="533" y="104" width="4" height="46" rx="2" fill="#C8A86E"/>
+      <rect x="563" y="96" width="4" height="54" rx="2" fill="#C8A86E"/>
+      <rect x="593" y="108" width="4" height="42" rx="2" fill="#C8A86E"/>
+      <ellipse cx="535" cy="102" rx="13" ry="12" fill="#B9793F"/><ellipse cx="535" cy="99" rx="9" ry="6" fill="#E8C79A"/>
+      <ellipse cx="565" cy="94" rx="14" ry="13" fill="#A4652F"/><ellipse cx="565" cy="91" rx="9" ry="6" fill="#DDB789"/>
+      <ellipse cx="595" cy="106" rx="13" ry="12" fill="#C08A54"/><ellipse cx="595" cy="103" rx="9" ry="6" fill="#ECD0A6"/>
+    </g>
+  </g>
+
+  <!-- 4 · the prize ribbon, waiting (gently bobs) -->
+  <g class="b302-rib">
+    <rect x="740" y="118" width="4" height="40" fill="#E7A62C"/>
+    <polygon points="724,150 744,128 744,170" fill="#E7A62C"/>
+    <polygon points="764,150 744,128 744,170" fill="#F3C85A"/>
+    <g>
+      <circle cx="744" cy="96" r="26" fill="url(#b302rib)" stroke="#C88A1E" stroke-width="2"/>
+      <g stroke="#D9A433" stroke-width="2" opacity=".6">
+        <line x1="744" y1="70" x2="744" y2="122"/><line x1="718" y1="96" x2="770" y2="96"/>
+        <line x1="726" y1="78" x2="762" y2="114"/><line x1="762" y1="78" x2="726" y2="114"/>
+      </g>
+      <circle cx="744" cy="96" r="10" fill="#FFF2C6" stroke="#C88A1E" stroke-width="2"/>
+      <circle class="b302-spark" cx="744" cy="96" r="3" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- drifting dust motes in the gallery light -->
+  <circle class="b302-mote" cx="300" cy="120" r="2.4" fill="#FFF6DD"/>
+  <circle class="b302-mote b302-spark2" cx="660" cy="130" r="2" fill="#FFF6DD"/>
+  <circle class="b302-mote b302-spark3" cx="470" cy="110" r="2.2" fill="#FFF6DD"/>
+  <circle class="b302-spark b302-spark2" cx="236" cy="60" r="2.6" fill="#FFFFFF"/>
+  <circle class="b302-spark b302-spark3" cx="612" cy="70" r="2.2" fill="#FFFFFF"/>
+</svg>

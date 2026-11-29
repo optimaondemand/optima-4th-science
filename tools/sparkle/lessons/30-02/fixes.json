@@ -1,0 +1,304 @@
+[
+ {
+  "kind": "fix",
+  "why": "unit label: “Ecosystems & Energy” is a leftover; Module 30 sits under Matter, Magnets & Changes",
+  "old": "<div class=\"info-detail\">Ecosystems &amp; Energy</div>",
+  "new": "<div class=\"info-detail\">Matter, Magnets &amp; Changes</div>"
+ },
+ {
+  "kind": "fix",
+  "why": "science label: chemical change is physical science",
+  "old": "<div class=\"info-detail\">Life Science</div>",
+  "new": "<div class=\"info-detail\">Physical Science</div>"
+ },
+ {
+  "kind": "fix",
+  "why": "standards label (ticked): drop the Texas TEKS code; the plan lists only SC.4.P.9.1",
+  "old": "<div class=\"info-value\">SC.4.P.9.1 · TEKS 4.6(D)</div>",
+  "new": "<div class=\"info-value\">SC.4.P.9.1</div>"
+ },
+ {
+  "kind": "fix",
+  "why": "quarter label in the footer: week 30 is Q4 (the header already says Q4)",
+  "old": "Science &middot; Quarter 3 &middot; Student Lesson Page",
+  "new": "Science &middot; Quarter 4 &middot; Student Lesson Page"
+ },
+ {
+  "kind": "fix",
+  "why": "22.01 leftover (ticked): the Warm-Up title named the toaster lesson",
+  "old": "<div class=\"act-title\">🌅 Warm-Up: What Goes In, What Comes Out?</div>\n        <div class=\"act-subtitle\">A familiar device, a hidden change</div>",
+  "new": "<div class=\"act-title\">🌅 Warm-Up: Two Boxes, One Question</div>\n        <div class=\"act-subtitle\">One melted, one changed — but only one is new</div>"
+ },
+ {
+  "kind": "fix",
+  "why": "22.01 leftover (ticked): the toaster → the two art-show boxes",
+  "old": "<p>Think about a toaster. You drop in cold bread. A minute later, you pull out hot toast.</p>",
+  "new": "<p>The art show opens today. Two boxes came back from that hot truck. One holds yesterday’s rainbow crayon slab. The other holds a wire sculpture that went in shiny silver and came out covered in reddish-brown rust.</p>"
+ },
+ {
+  "kind": "fix",
+  "why": "22.01 leftover (ticked): the toaster sketch → the game (played on the page), and the flippair anchor",
+  "old": "<p>In your notebook, draw a quick sketch of a toaster. On one side, label what goes IN. On the other, label what comes OUT. (Hint: bread on both sides — but something invisible is also going in. What is it?)</p>",
+  "new": "<p>Both boxes changed in the heat. But only one of them is really a new material. Match each thing to what it became, then decide: same stuff, or something new?</p>"
+ },
+ {
+  "kind": "fix",
+  "why": "22.01 leftover (ticked): Notice & Wonder about the toaster",
+  "old": "<div class=\"socratic-q\">\\s*<span class=\"sq-icon\">🤔</span>\\s*<div>\\s*<div class=\"label\">Notice &amp; Wonder</div>.*?</div>\\s*</div>\\s*</div>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "fix",
+  "why": "22.01 leftover (ticked): the “energy can CONVERT … toasters” callout",
+  "old": "<div class=\"callout callout-tip\">\\s*<span class=\"callout-icon\">💡</span>\\s*<p>Today you\\'ll learn that energy can CONVERT.*?</p>\\s*</div>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "fix",
+  "why": "Word Wall (ticked): “Device” is an energy-lesson leftover; this lesson is about evidence of a new substance",
+  "old": "<div class=\"fc-emoji\">⚙️</div><div class=\"fc-word\">Device</div><div class=\"fc-tap\">tap to flip</div></div><div class=\"flip-card-back\"><div class=\"fc-word-back\">Device</div><div class=\"fc-def\">A tool or machine designed to do a job. Most devices convert energy from one form to another — a flashlight, a toaster, a fan are all devices.</div>",
+  "new": "<div class=\"fc-emoji\">🔎</div><div class=\"fc-word\">Evidence</div><div class=\"fc-tap\">tap to flip</div></div><div class=\"flip-card-back\"><div class=\"fc-word-back\">Evidence</div><div class=\"fc-def\">Observations that help you prove what happened. A color you can’t reverse, a new gas or a new smell are evidence of a chemical change.</div>"
+ },
+ {
+  "kind": "fix",
+  "why": "Word Wall (ticked): “Magnetic” is a magnet-lesson leftover; this lesson contrasts physical and chemical change",
+  "old": "<div class=\"fc-emoji\">🔩</div><div class=\"fc-word\">Magnetic</div><div class=\"fc-tap\">tap to flip</div></div><div class=\"flip-card-back\"><div class=\"fc-word-back\">Magnetic</div><div class=\"fc-def\">A material that a magnet can attract. Iron, nickel, and steel are magnetic. Aluminum, copper, plastic, and wood are not.</div>",
+  "new": "<div class=\"fc-emoji\">♻️</div><div class=\"fc-word\">Physical change</div><div class=\"fc-tap\">tap to flip</div></div><div class=\"flip-card-back\"><div class=\"fc-word-back\">Physical change</div><div class=\"fc-def\">A change in shape, size or state, but NOT in the material. Melted wax is still wax. Torn paper is still paper. Nothing new forms.</div>"
+ },
+ {
+  "kind": "plain",
+  "why": "Word Wall: no dashes in the definitions",
+  "old": "The starting materials are no longer there — they became something else.",
+  "new": "The starting materials are gone. They became something else."
+ },
+ {
+  "kind": "plain",
+  "why": "Word Wall: no dashes",
+  "old": "When wood burns, ash and smoke are new substances — the wood is gone.",
+  "new": "When wood burns, the ash and smoke are new substances and the wood is gone."
+ },
+ {
+  "kind": "plain",
+  "why": "Word Wall: no dashes",
+  "old": "A chemical change where iron + air + water slowly form a NEW reddish-brown substance called rust (iron oxide).",
+  "new": "A chemical change where iron, air and water slowly form a NEW reddish-brown substance called rust (iron oxide)."
+ },
+ {
+  "kind": "plain",
+  "why": "cut filler; no dash",
+  "old": "<p>These six words show up all through the lesson\\. <strong>Tap a card to flip it</strong>.*?</p>",
+  "new": "<p><strong>Tap a card to flip it</strong> and read what the word means.</p>",
+  "regex": true
+ },
+ {
+  "kind": "fix",
+  "why": "supply list (ticked): “a sunny window” is a copy-paste leftover",
+  "old": "\\s*<span class=\"need-chip\"><span>🔆</span>A sunny window or memory of one</span>",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "fix",
+  "why": "supply list (ticked): no notebook needed (answers are typed on the page)",
+  "old": "\\s*<span class=\"need-chip\"><span>📓</span>Science notebook</span>",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "plain",
+  "why": "Part 1: no dashes",
+  "old": "The starting materials are gone — they've transformed into something else with different properties.",
+  "new": "The starting materials are gone. They turned into something else with different properties."
+ },
+ {
+  "kind": "plain",
+  "why": "Part 1: no dashes; anchor for the two-lane game",
+  "old": "When iron <span class=\"vtip\">rusts<span class=\"vtip-box\"><span class=\"vtip-word\">Rusting</span>Iron + air + water → rust.</span></span>, the silver-gray iron is gone — replaced by reddish-brown rust. When wood <span class=\"vtip\">burns<span class=\"vtip-box\"><span class=\"vtip-word\">Burning</span>Fast chemical change with light + heat.</span></span>, the wood becomes ash, gas, water vapor, and light. When pancake batter cooks, the gooey batter becomes a soft, dry pancake.",
+  "new": "When iron <span class=\"vtip\">rusts<span class=\"vtip-box\"><span class=\"vtip-word\">Rusting</span>Iron, air and water make rust.</span></span>, the silver-gray iron is gone, replaced by reddish-brown rust. When wood <span class=\"vtip\">burns<span class=\"vtip-box\"><span class=\"vtip-word\">Burning</span>A fast chemical change with light and heat.</span></span>, the wood becomes ash, gas and light. Pancake batter cooks into a soft, dry pancake you can’t turn back.</p>\n      <p>Try it: run a melt and a burn side by side, and watch which one comes back."
+ },
+ {
+  "kind": "cut",
+  "why": "lean: the Stop & Think (rusty nail) is played by the two-lane game and the detector, so keep one thinking stop per tab",
+  "old": "<div class=\"socratic-q\">\\s*<span class=\"sq-icon\">🛑</span>\\s*<div>\\s*<div class=\"label\">Stop &amp; Think</div>.*?</div>\\s*</div>\\s*</div>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "plain",
+  "why": "Part 2: anchor for the detector game after the “two or three clues” line",
+  "old": "One clue alone might not be enough. But if you see TWO or THREE clues together — like burning wood (light + heat + smoke + smell) — you can be confident a chemical change happened.",
+  "new": "One clue alone might not be enough. But if you see TWO or THREE clues together, like burning wood (light, heat, smoke and a new smell), you can be sure a chemical change happened.</p>\n      <p>Try it: run the detector over three real changes and count the signs."
+ },
+ {
+  "kind": "plain",
+  "why": "Part 2: no dashes in the misconception box (it is the CER claim later, so keep the idea)",
+  "old": "Some people think chemical changes always happen fast and dramatically (like fireworks). Many are slow — rust takes weeks or months. The speed isn't the test. What matters is whether NEW substances formed.",
+  "new": "Some people think chemical changes always happen fast, like fireworks. Many are slow. Rust takes weeks or months. Speed is not the test. What matters is whether a NEW substance formed."
+ },
+ {
+  "kind": "cut",
+  "why": "lean: the six-change infographic repeats what the detector and judge games show",
+  "old": "<div class=\"lesson-figure scroll-reveal\">\\s*<div class=\"lesson-figure-label\">⚗️ Six Chemical Changes.*?</div>\\s*</div>\\s*(?=<div style=\"background:#FFF6E5)",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "cut",
+  "why": "lean: the Key Concept box repeats the paragraph above it",
+  "old": "<div style=\"background:#FFF6E5;border:2\\.5px solid #F0C97A;[^>]*>\\s*<div[^>]*>⭐ Key Concept</div>.*?</p>\\s*</div>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "cut",
+  "why": "lean + leftover: the Stop & Reason names “the three devices above”, an energy-lesson leftover",
+  "old": "<div class=\"socratic-q\">\\s*<span class=\"sq-icon\">🧠</span>\\s*<div>\\s*<div class=\"label\">Stop &amp; Reason</div>.*?</div>\\s*</div>\\s*</div>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "cut",
+  "why": "lean: the Four Chemical Changes tap diagram, the Observe & Reason, the two Amazing Florida Facts, the phosphate Florida connection and the 5th-grade Go Deeper all come out. Part 4 = the old Explore: judge the art-show entries",
+  "old": "<h3 style=\"font-size:22px;color:#0E1C42;font-weight:900;margin-bottom:10px;margin-top:22px;\">Four Chemical Changes</h3>.*?(?=<div class=\"tab-next-wrap\">)",
+  "new": "<h3 style=\"font-size:22px;color:#0E1C42;font-weight:900;margin-bottom:10px;margin-top:22px;\">Part 3 · Judge the Art Show</h3>\n      <p>The art show is open, and the giant rainbow crayon is the star. But Sunshine Freight is back: “Other entries changed in that hot truck too, so THEY became new materials as well.”</p>\n      <p>The judge needs help. Look at each entry, read what you can observe, and rule on it: new substance, or same stuff in a new shape?</p>\n\n      ",
+  "regex": true
+ },
+ {
+  "kind": "cut",
+  "why": "Part 4 replaces the Explore tab, so the next button goes to Self-Check",
+  "old": "<div class=\"tab-next-wrap\">\n        <button class=\"tab-next-btn\" onclick=\"switchTab('explore')\">Continue to 🔬 Explore →</button>",
+  "new": "<div class=\"tab-next-wrap\">\n        <button class=\"tab-next-btn\" onclick=\"switchTab('quiz')\">Continue to 🧠 Self-Check →</button>"
+ },
+ {
+  "kind": "cut",
+  "why": "lean: no Explore tab button",
+  "old": "\\s*<button class=\"tab-btn\" data-tab=\"explore\"[^>]*>.*?</button>",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "cut",
+  "why": "lean: tab order without Explore",
+  "old": "var TAB_ORDER = ['vocab','lesson','explore','quiz','assignment'];",
+  "new": "var TAB_ORDER = ['vocab','lesson','quiz','assignment'];"
+ },
+ {
+  "kind": "cut",
+  "why": "lean: remove the whole Explore tab (its Year-End Reflection becomes Part C; its facts and Go Deeper go with it)",
+  "old": "<!-- ═+ -->\\s*<!-- TAB 3: GUIDED EXPLORATION\\s*-->\\s*<!-- ═+ -->\\s*<div class=\"tab-panel\" id=\"tab-explore\">.*?(?=<!-- ═+ -->\\s*<!-- TAB 4)",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "cut",
+  "why": "lean: no Part A word bank",
+  "old": "<p[^>]*>🔍 Part A &mdash; Match the Word</p>.*?(?=<p[^>]*>🌿 Part B)",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "plain",
+  "why": "Part B question 5 no longer points at the cut diagram (same task)",
+  "old": "Pick ONE chemical change from the diagram (burning wood, iron rusting, baking bread, baking soda + vinegar). Name TWO pieces of evidence and the NEW substance that formed.",
+  "new": "Pick ONE chemical change from today: burning wood, iron rusting, baking bread, or baking soda and vinegar. Name TWO pieces of evidence and the NEW substance that formed."
+ },
+ {
+  "kind": "plain",
+  "why": "Part B question 5 label (Gathered Answers)",
+  "old": "data-label=\"Pick ONE chemical change from the diagram (burning...\"",
+  "new": "data-label=\"One chemical change: two pieces of evidence and the new substance\""
+ },
+ {
+  "kind": "cut",
+  "why": "Part B: Bethany kept Q5 and Q7; cut Q6 (physical vs chemical is taught by the two-lane game and the case)",
+  "old": "<div class=\"pq\">\\s*<span class=\"pq-num\"[^>]*>6</span>.*?id=\"ans-2\"[^>]*></textarea>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "plain",
+  "why": "Part B question 7 label (Gathered Answers)",
+  "old": "data-label=\"YEAR-END REFLECTION: Name ONE specific concept fro...\"",
+  "new": "data-label=\"What surprised you most this year, and why\""
+ },
+ {
+  "kind": "fix",
+  "why": "9.01 leftover (ticked): Part C was a food chain; the plan’s task is the Year-End Reflection portfolio",
+  "old": "🎨 Part C &mdash; Build Your Own Food Chain",
+  "new": "🎨 Part C &mdash; Your Year-End Scientist Portfolio"
+ },
+ {
+  "kind": "fix",
+  "why": "9.01 leftover (ticked): Part C task → the year-end portfolio (typed on the page, plus a required labeled drawing)",
+  "old": "<p style=\"font-size:15px;color:#9A8E82;margin-bottom:14px;\">In your science notebook, draw a <strong>new</strong> food chain.*?<p style=\"font-size:15px;color:#9A8E82;margin-bottom:14px;\">Use colors\\. Label every part\\.</p>",
+  "new": "<p style=\"font-size:15px;color:#9A8E82;margin-bottom:14px;\">Close out your year like a real scientist. Fill in your portfolio below: your <strong>favorite science topic</strong> this year, <strong>three things</strong> you learned, and <strong>one question</strong> you still want to explore in 5th grade.</p>\n      <p style=\"font-size:15px;color:#9A8E82;margin-bottom:14px;\">Then draw and label your favorite science moment from the year.</p>",
+  "regex": true
+ },
+ {
+  "kind": "fix",
+  "why": "9.01 leftover (ticked): Reflect asked about a hawk; the lean shape cuts Reflect",
+  "old": "<div class=\"socratic-q\">\\s*<span class=\"sq-icon\">🤔</span>\\s*<div>\\s*<div class=\"label\">Reflect</div>.*?</div>\\s*</div>\\s*</div>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "plain",
+  "why": "shorter CER directions (the C/E/R boxes explain each part)",
+  "old": "Write a short argument explaining whether you agree or disagree. Use at least <strong>two pieces of evidence</strong> from today's lesson to support your claim.",
+  "new": "Do you agree or disagree? Prove it with <strong>two pieces of evidence</strong> from today’s lesson."
+ },
+ {
+  "kind": "plain",
+  "why": "shorter",
+  "old": "All of your written responses — gathered in one place so you can copy or download them for Canvas turn-in.",
+  "new": "All your answers in one place. Copy or download them to turn in on Canvas."
+ },
+ {
+  "kind": "cut",
+  "why": "lean: checklist without Part A",
+  "old": "<div class=\"checklist-item\"[^>]*>\\s*<span class=\"check-icon\"[^>]*>☐</span>\\s*<span[^>]*><strong>Part A:</strong>.*?</div>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "plain",
+  "why": "checklist: Part B has 2 questions now",
+  "old": "Questions 5, 6, and 7 answered in complete sentences using lesson vocabulary.",
+  "new": "Both questions answered in complete sentences, using words from today."
+ },
+ {
+  "kind": "plain",
+  "why": "checklist: Part C matches the portfolio task and ends with the required sketch",
+  "old": "A year-end Scientist Portfolio with a favorite topic, 3 things learned, a question for 5th grade, a Florida connection, and a closing thought.",
+  "new": "My portfolio: a favorite topic, 3 things I learned and a question for 5th grade. Plus your labeled sketch."
+ },
+ {
+  "kind": "cut",
+  "why": "lean: no separate Big Question answer",
+  "old": "<div class=\"checklist-item\"[^>]*>\\s*<span class=\"check-icon\"[^>]*>☐</span>\\s*<span[^>]*><strong>Key Question Response:</strong>.*?</div>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "cut",
+  "why": "lean: no separate Big Question answer",
+  "old": "<p>Now that you've finished the lesson, write a <strong>2–3 sentence answer</strong>.*?</p>\\s*",
+  "new": "",
+  "regex": true
+ },
+ {
+  "kind": "plain",
+  "why": "checklist: shorter evidence line",
+  "old": "<strong>Evidence Response:</strong> I made a claim about whether all chemical changes happen fast, supported with two pieces of evidence.",
+  "new": "<strong>Use Your Evidence:</strong> My claim about whether all chemical changes are fast, with two pieces of evidence."
+ },
+ {
+  "kind": "cut",
+  "why": "lean: answers are typed on the page, so one way to turn in (this also drops “explaining your food chain”, a 9.01 leftover)",
+  "old": "Submit your work however works best for you:<br/><br/>.*?(?=\\s*</div>\\s*</div>)",
+  "new": "Download your field journal (it has your answers and your sketch) and upload it to the Canvas assignment. Or copy your Gathered Answers (above) into Canvas.",
+  "regex": true
+ }
+]
