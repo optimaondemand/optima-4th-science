@@ -41,6 +41,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': '(Hold up the FASTEST sign, cross out the word and write FARTHER.) There. Now the sign tells the truth.\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and Zippy’s sign goes into your Field Notebook.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Next lesson]\nNext time: waves. How can energy travel across the water, while the water itself mostly stays put?'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR activity · Set Up the Fair Race', 'length': '40–50 s', 'want': False, 'slug': 'g4sci-25-2-vr', 'parts': [
+    {'label': '🥅 Your mission', 'tag': 'VR FIELD MISSION', 'title': 'Set up the fair race', 'col': C_CASE, 'rows': [['🏁', 'Same start + finish — same distance for both'], ['🤖', 'Go-Kart (Scoot) vs Red Convertible (Zippy)'], ['⏱️', 'A clock — whoever finishes in less time wins']]},
+    {'label': '📸 Turn it in', 'tag': 'ON CANVAS', 'title': 'Photo of the fair lane', 'col': C_GREEN, 'body': 'Snap the fair race lane with both racers, the measure and the clock, then submit it to the 25.02 VR assignment.'}],
+    'script': 'It’s Sam Park. Rosa might trade her robot Zippy for my robot Scoot, and Zippy’s sign brags “90 steps — the fastest!” But 90 steps only says how far it went, not how fast.\n\n[ON SCREEN: Your mission]\nGo to the Tennis Court and build a fair race: a start line and a finish line the same distance for both, a way to measure, and a clock. Line up Scoot and Zippy at the same start.\n\n[ON SCREEN: Turn it in]\nSay your fair test out loud — same distance, start together, whoever finishes in less time is faster. Going farther or taking longer alone doesn’t prove speed. Take a photo and submit it. No headset today? Call the race on the page instead.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')
