@@ -276,6 +276,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Set Up the Crash Test",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-21-2-vr",
+   "parts": [
+    {
+     "label": "🥽 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Set up the crash test",
+     "col": "#1F7F86",
+     "rows": [
+      [
+       "🛝",
+       "Ramp — Lumber on Granite Blocks"
+      ],
+      [
+       "🔴",
+       "Marble rolls into a Granite Block"
+      ],
+      [
+       "📏",
+       "Yard Stick measures the slide (2-ft rule)"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of your crash test",
+     "col": "#2F7A55",
+     "body": "Snap the ramp, block and yard stick; submit it to the 21.02 VR assignment."
+    }
+   ],
+   "script": "(Push one fist into the other palm like a bump.) A golf cart bumped Rosa’s cart, so the pier wants a speed limit — a bump can roll a thing no more than two feet. Let’s crash-test it.\n\n[ON SCREEN: Your mission]\nGo to the Playground and build a ramp with a marble, a Granite Block for it to hit, and a yard stick to measure the slide. Park a Go-Kart beside it for the real cart.\n\n[ON SCREEN: Turn it in]\nRun it from a low start and a high start, and say how the faster roller pushes the block farther — that’s why the pier needs a speed limit. Then take one photo and submit it. No headset today? Run the crash test on the page instead."
   }
  },
  "pics": {
