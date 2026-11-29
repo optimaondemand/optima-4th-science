@@ -262,6 +262,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Judge the Bright Ideas",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-23-2-vr",
+   "parts": [
+    {
+     "label": "🥅 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Judge the Bright Ideas",
+     "col": "#1F7F86",
+     "rows": [
+      [
+       "🌬️",
+       "Windmill pump — wind spins it (works)"
+      ],
+      [
+       "🛞",
+       "Waterwheel in still water (won’t turn)"
+      ],
+      [
+       "🌀",
+       "“Magic fan” — makes no energy (impossible)"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of the three entries",
+     "col": "#2F7A55",
+     "body": "Snap all three contest entries on the judging bench, then submit it to the 23.02 VR assignment."
+    }
+   ],
+   "script": "It’s Sam Park. Pelican Canal is a dead end, so its water barely moves and goes green — and the neighbors want it moving with no power bill. The Gazette asked me to judge their Bright Ideas Contest.\n\n[ON SCREEN: Your mission]\nGo to the newsroom and build the three entries on the judging bench: a windmill pump, a waterwheel, and a “magic fan.” Test each one and say where it would get its energy.\n\n[ON SCREEN: Turn it in]\nThe windmill wins, because the wind is a real energy source. The waterwheel needs moving water the canal doesn’t have, and nothing makes its own energy, so the magic fan can’t work. Take one photo of all three and submit it. No headset today? Judge the contest on the page instead."
   }
  },
  "pics": {
