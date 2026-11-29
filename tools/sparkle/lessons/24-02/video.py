@@ -42,6 +42,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': '(Hold up the napkin again.) Free energy? Nope. It started as food!\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and Teo’s napkin goes into your Field Notebook.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Bonus: the glowing wake]\nWant a surprise? Drag a boat across a dark Florida lagoon and watch the water.\n\n[ON SCREEN: Next week]\nNext week: how things move!'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR activity · Build the Energy Chain', 'length': '40–50 s', 'want': False, 'slug': 'g4sci-24-2-vr', 'parts': [
+    {'label': '🥅 Your mission', 'tag': 'VR FIELD MISSION', 'title': 'Build the energy chain', 'col': C_CASE, 'rows': [['🍎', 'Food (chemical) → 🚲 pedaling (motion)'], ['⚡', 'Generator (electrical) → 💡 lights (light)'], ['🔎', 'Trace it back — add the Sun']]},
+    {'label': '📸 Turn it in', 'tag': 'ON CANVAS', 'title': 'Photo of the whole chain', 'col': C_GREEN, 'body': 'Snap the chain in order with arrows, then submit it to the 24.02 VR assignment.'}],
+    'script': 'It’s Sam Park. It’s the boat parade, every outlet is taken, and Teo’s napkin plan runs the cart’s lights from a bike. He calls it free energy — but energy never comes from nowhere.\n\n[ON SCREEN: Your mission]\nGo to the night city and build Teo’s plan as a chain: food, then pedaling, then the generator, then the lights, with arrows between them.\n\n[ON SCREEN: Turn it in]\nWalk it and name each energy, and the proof — the lights glow only while someone pedals. Trace it one more step back to the Sun, take a photo and submit it. No headset today? Trace the chain back on the page instead.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')
