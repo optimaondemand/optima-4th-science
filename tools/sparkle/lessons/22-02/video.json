@@ -245,6 +245,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Build the Backup Light",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-22-2-vr",
+   "parts": [
+    {
+     "label": "🥅 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Build the backup light",
+     "col": "#1F7F86",
+     "rows": [
+      [
+       "☁️",
+       "Failed solar light — clouds, no sun"
+      ],
+      [
+       "🏮",
+       "Backup: Water Wheel → Lantern (no sun)"
+      ],
+      [
+       "🛡️",
+       "Shelter it behind a Granite Block in the storm"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of both lights",
+     "col": "#2F7A55",
+     "body": "Snap the failed solar light and your storm-ready backup, then submit it to the 22.02 VR assignment."
+    }
+   ],
+   "script": "It’s Sam Park. A big storm is coming — clouds for days, so the jetty’s solar light can’t charge. The keeper needs a backup light that shines right through it.\n\n[ON SCREEN: Your mission]\nGo to the Factory and build two lights. First the solar one that failed, with clouds over it so you can show why it can’t charge. Then your backup: a water wheel for power and a lantern that stays lit with no sun, sheltered behind a block from the storm.\n\n[ON SCREEN: Turn it in]\nStand by each one and say why the solar light failed and how yours keeps shining. Take one photo of both and submit it. No headset today? Climb the version ladder on the page instead — fix each failed try until version four shines through the whole storm."
   }
  },
  "pics": {
