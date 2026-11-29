@@ -43,6 +43,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': '(Pretend to hand a nugget back.) Sorry, Kai. Not rich today!\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and a chip of fool’s gold goes into your Field Notebook.\n\n[ON SCREEN: Fool’s gold]\nRemember: looks can fool you. Tests can’t.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Next lesson]\nNext lesson: changes that don’t make anything new!'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR activity · Set Up the Assay Bench', 'length': '40–50 s', 'want': False, 'slug': 'g4sci-29-2-vr', 'parts': [
+    {'label': '🥅 Your mission', 'tag': 'VR FIELD MISSION', 'title': 'Set up the assay bench', 'col': C_CASE, 'rows': [['🏷️', 'Kai’s 4 finds — gold/silver/diamond/coin'], ['🔬', 'Name the test that IDs each one'], ['📋', 'Data table: tag → test → real material']]},
+    {'label': '📸 Turn it in', 'tag': 'ON CANVAS', 'title': 'Photo of the finds + data table', 'col': C_GREEN, 'body': 'Snap the four finds and your data table, then submit it to the 29.02 VR assignment.'}],
+    'script': 'It’s Dr. Priya Nair. Kai panned the creek and came back with a pouch of treasure, tagged gold, silver, a diamond and an old coin. But he only looked — and looks can’t prove what a material is.\n\n[ON SCREEN: Your mission]\nGo to Western Town and set up an assay bench: lay out his four finds and a data table. Name the test that identifies each one — a streak, a magnet, a scratch, a weigh-in.\n\n[ON SCREEN: Turn it in]\nThe “gold” is fool’s gold, the “silver” bolt is steel, the “diamond” is glass, and the “coin” is aluminum. Write it in your table, take a photo and submit it. No headset today? Identify the finds on the page instead.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'part2', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')
