@@ -313,6 +313,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Build the Trophy Test Bench",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-27-2-vr",
+   "parts": [
+    {
+     "label": "🥅 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Build the trophy test bench",
+     "col": "#7A5BB5",
+     "rows": [
+      [
+       "💧",
+       "Rain test — waterproof?"
+      ],
+      [
+       "💥",
+       "Glass jar — the thing that WOULD shatter"
+      ],
+      [
+       "⚖️",
+       "Scale — under 300 g?"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of the trophy + 3 tests",
+     "col": "#2F7A55",
+     "body": "Snap the trophy with all three property tests around it, then submit it to the 27.02 VR assignment."
+    }
+   ],
+   "script": "It’s Dr. Priya Nair. Mr. Ortiz wants a new trophy, and it lives outside by the creek — so it has to survive the rain, it must not shatter if it’s dropped, and it has to stay light enough to lift.\n\n[ON SCREEN: Your mission]\nGo to the Great Hall and build the trophy, then set up three tests around it: rain for waterproof, a glass jar for the thing that would shatter, and a scale for the weight.\n\n[ON SCREEN: Turn it in]\nWalk it and name the property each test checks — the job needed all three, and the right material has all three. Heavy and strong wasn’t best. Take a photo and submit it. No headset today? Rule the designs out on the page instead."
   }
  },
  "pics": {
