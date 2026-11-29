@@ -241,6 +241,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Build the Evidence Table",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-20-2-vr",
+   "parts": [
+    {
+     "label": "🥽 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Build the evidence table",
+     "col": "#1F7F86",
+     "rows": [
+      [
+       "🌡️",
+       "Heat → Fire Pit + Thermometer"
+      ],
+      [
+       "🔊",
+       "Sound → a Drum (rice jumps)"
+      ],
+      [
+       "💡",
+       "Electricity → Bulb + Battery + light meter"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of all three stations",
+     "col": "#2F7A55",
+     "body": "Snap your three measuring stations and submit it to the 20.02 VR assignment."
+    }
+   ],
+   "script": "(Tap a finger like reading a gauge.) Councilor Ruiz doesn’t believe energy moves — she wants numbers she can check. Let’s give her proof.\n\n[ON SCREEN: Your mission]\nGo to the Optima Centum Gallery and build an evidence table: a fire pit and thermometer for heat, a drum for sound, and a bulb with a battery and a light meter for electricity.\n\n[ON SCREEN: Turn it in]\nWalk to each station and say the reading that proves the energy moved — the thermometer goes up, the rice jumps higher, the meter reads high then zero. Then take one photo and submit it. No headset today? Play What Do the Numbers Prove on the page instead."
   }
  },
  "pics": {

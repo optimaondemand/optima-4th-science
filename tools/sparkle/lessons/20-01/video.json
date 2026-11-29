@@ -250,6 +250,46 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Build the Energy Stations",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-20-1-vr",
+   "parts": [
+    {
+     "label": "🥽 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Build the energy stations",
+     "col": "#1F7F86",
+     "rows": [
+      [
+       "💡",
+       "Light → Solar Panel (across space)"
+      ],
+      [
+       "🔊",
+       "Sound → Drum (through the air)"
+      ],
+      [
+       "🌡️",
+       "Heat → Fire Pit + Thermometer (the gap)"
+      ],
+      [
+       "🔌",
+       "Electricity → Bulb + Battery (a wire)"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of all four stations",
+     "col": "#2F7A55",
+     "body": "Snap your four energy stations and submit it to the 20.01 VR assignment."
+    }
+   ],
+   "script": "(Sweep a hand like a lighthouse beam.) At 9:41 last night, lightning hit the pier and all four sensors jumped at once. Let’s build the four ways energy moves.\n\n[ON SCREEN: Your mission]\nGo to the Lighthouse at night and set up four stations: a solar panel for light that crosses open space, a drum for sound that travels through the air, a fire pit and thermometer for heat that crosses the gap, and a bulb with a battery for electricity that needs a wire.\n\n[ON SCREEN: Turn it in]\nWalk to each station and say how that energy travels, then take one photo and submit it. No headset today? Play How Does It Travel on the page instead."
   }
  },
  "pics": {

@@ -41,6 +41,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': 'Case closed! You found red tide hiding in the water, and you picked the right tool for every job.\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and Sam’s red tide slide goes into your Field Notebook.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Next time]\nNext time we flip it around: tools for things that are really far away. Press Listen for Sam’s last word.'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR · Museum of the tiny', 'length': '40–50 s', 'want': True, 'parts': [
+    {'label': '🥽 VR Field Mission', 'tag': 'VR ACTIVITY', 'title': 'Build the museum of the tiny', 'col': C_BLUE, 'rows': [['🔬', 'A living cell + a blood cell'], ['⚡', 'A virus (electron scope)'], ['🧊', 'Build each one BIG']]},
+    {'label': '🗂 No headset?', 'tag': 'FIELD STATION', 'title': "Sam's size line", 'col': C_GREEN, 'body': 'Order five real pictures biggest to smallest, then mark where each tool stops.'}],
+    'script': '(Hold a thumb and finger almost touching.) Some things are far too small to see.\n\n[ON SCREEN: Build the museum of the tiny]\nThis one is in VR. Go to the Optima Chemistry Lab and build three giant models — a living cell, a blood cell and a virus — each on a table with a microscope. Make each one big, then say how tiny it really is and which tool finds it. Take a photo for Canvas.\n\n[ON SCREEN: Sam’s size line]\nNo headset today? Put five real pictures in size order, then show where your eyes and a hand lens stop and a microscope has to take over. Either way, press Listen for Sam.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'part2', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')

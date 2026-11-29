@@ -263,6 +263,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Build the Energy Ramp",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-19-1-vr",
+   "parts": [
+    {
+     "label": "🥽 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Build the energy ramp",
+     "col": "#1F7F86",
+     "rows": [
+      [
+       "1️⃣",
+       "Low ramp — 1 block high"
+      ],
+      [
+       "2️⃣",
+       "Middle ramp — 2 blocks high"
+      ],
+      [
+       "3️⃣",
+       "High ramp — 3 blocks high"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of all three ramps",
+     "col": "#2F7A55",
+     "body": "Snap your three ramps in a row and submit it to the 19.01 VR assignment."
+    }
+   ],
+   "script": "(Tip one hand up like a ramp.) Derby day! Head to Mars Crater and build me three ramps.\n\n[ON SCREEN: Your mission]\nMake a Low ramp on one block, a Middle ramp on two, and a High ramp on three. Put the same Soccer Ball at the top of each and a little stack of blocks at the bottom. Roll them one at a time.\n\n[ON SCREEN: Turn it in]\nSay which start knocks the blocks farthest and why — higher start, faster ball, more motion energy. Then take one photo of all three ramps and submit it. No headset today? Plan my hay bales on the page instead."
   }
  },
  "pics": {

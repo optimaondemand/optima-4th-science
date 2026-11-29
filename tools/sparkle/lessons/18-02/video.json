@@ -234,6 +234,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Set Up the Star Party",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-18-2-vr",
+   "parts": [
+    {
+     "label": "🥽 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Set up the star party sky",
+     "col": "#1F7F86",
+     "rows": [
+      [
+       "🔭",
+       "Telescope: Moon + Saturn"
+      ],
+      [
+       "✨",
+       "Binoculars: the Seven Sisters"
+      ],
+      [
+       "🌌",
+       "Too far: show Webb’s picture"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of all three stations",
+     "col": "#2F7A55",
+     "body": "Snap your sky and submit it to the 18.02 VR assignment."
+    }
+   ],
+   "script": "(Put your hands up like you’re holding a headset.) Star-party day! Head to the Optima Planetarium and build the night sky.\n\n[ON SCREEN: Your mission]\nMake three stations. Put the telescope with the Moon and Saturn for the close, bright wishes. Set the binoculars by the Seven Sisters, because they’re wide enough to fit the whole cluster. Put the far galaxy up high, out of reach — only a space telescope could show it, so we show Webb’s picture.\n\n[ON SCREEN: Turn it in]\nWalk each station and say which tool grants which wish, then take one photo of all three and submit it. No headset today? Do Catch Enough Light on the page instead."
   }
  },
  "pics": {

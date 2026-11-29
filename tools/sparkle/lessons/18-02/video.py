@@ -43,6 +43,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': 'Case closed! Every kid gets their wish, because you matched each wish to the right tool.\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and your star party ticket goes into your Field Notebook.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Next week]\nNext week Sam’s tools get a new job: energy and motion. Press Listen for Sam’s last word.'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR activity · Set Up the Star Party', 'length': '40–50 s', 'want': False, 'slug': 'g4sci-18-2-vr', 'parts': [
+    {'label': '🥽 Your mission', 'tag': 'VR FIELD MISSION', 'title': 'Set up the star party sky', 'col': C_CASE, 'rows': [['🔭', 'Telescope: Moon + Saturn'], ['✨', 'Binoculars: the Seven Sisters'], ['🌌', 'Too far: show Webb’s picture']]},
+    {'label': '📸 Turn it in', 'tag': 'ON CANVAS', 'title': 'Photo of all three stations', 'col': C_GREEN, 'body': 'Snap your sky and submit it to the 18.02 VR assignment.'}],
+    'script': '(Put your hands up like you’re holding a headset.) Star-party day! Head to the Optima Planetarium and build the night sky.\n\n[ON SCREEN: Your mission]\nMake three stations. Put the telescope with the Moon and Saturn for the close, bright wishes. Set the binoculars by the Seven Sisters, because they’re wide enough to fit the whole cluster. Put the far galaxy up high, out of reach — only a space telescope could show it, so we show Webb’s picture.\n\n[ON SCREEN: Turn it in]\nWalk each station and say which tool grants which wish, then take one photo of all three and submit it. No headset today? Do Catch Enough Light on the page instead.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'part3', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')

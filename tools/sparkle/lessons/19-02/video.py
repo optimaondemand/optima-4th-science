@@ -40,6 +40,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': 'Case closed! A fair test with lots of trials beat one lucky try.\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and Coach Dee’s fluke sock goes into your Field Notebook.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Bullseye Derby]\nThen try Bullseye Derby. Tell me how many stars you got!\n\n[ON SCREEN: Next week]\nNext week, we follow the energy. Press Listen for Sam’s last word.'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR activity · Set Up the Fair Test', 'length': '40–50 s', 'want': False, 'slug': 'g4sci-19-2-vr', 'parts': [
+    {'label': '🥽 Your mission', 'tag': 'VR FIELD MISSION', 'title': 'Set up the fair test', 'col': C_CASE, 'rows': [['🔧', 'Change ONE thing (the start height)'], ['🟰', 'Keep the rest the SAME'], ['🔁', 'Run it MANY times (same ball ×3)']]},
+    {'label': '📸 Turn it in', 'tag': 'ON CANVAS', 'title': 'Photo of your fair test', 'col': C_GREEN, 'body': 'Snap your ramp, the three balls and the Keep-the-Same shelf; submit it to the 19.02 VR assignment.'}],
+    'script': '(Hold up one finger, then a flat hand.) Coach Dee says height doesn’t matter, but her test changed a bunch of things at once. Let’s prove it the fair way.\n\n[ON SCREEN: Your mission]\nGo to Dr. Victor’s Laboratory and build one ramp. Line up the same Soccer Ball three times for three tries, and make a Keep the Same shelf for everything you don’t change. The only thing you change is the start height.\n\n[ON SCREEN: Turn it in]\nSay the plan out loud — change one thing, keep the rest the same, run it many times — then take one photo and submit it. No headset today? Fix Coach Dee’s test on the page instead.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')

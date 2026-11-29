@@ -39,6 +39,10 @@ S['part1'] = {'label': 'Part 1 · three kinds of mitigation (Clue 2)', 'length':
     'script': '[ON SCREEN: Built]\nShutters like these are built mitigation. People make them and hang them. Now drag each photo onto its shelf: built, natural or planning. Press Listen.'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR · Build a storm-safe home', 'length': '40–50 s', 'want': True, 'parts': [
+    {'label': '🥽 VR Field Mission', 'tag': 'VR ACTIVITY', 'title': 'Build the Rivera house that stands', 'col': C_BLUE, 'rows': [['🏗️', 'Built: raise it on posts'], ['🌿', 'Natural: a dune with plants'], ['📋', 'Planning: the way out']]},
+    {'label': '🗂 No headset?', 'tag': 'FIELD STATION', 'title': 'Storm plan on a budget', 'col': C_GREEN, 'body': 'Seven coins, five storm problems. Cover them all without going over budget.'}],
+    'script': '(Hold up three fingers.) Engineers protect a town three ways: things they build, natural helpers, and a plan.\n\n[ON SCREEN: Build the Rivera house that stands]\nThis one is in VR. Go to Skull Cove and build the Riveras’ house so it stands up to the next storm. Raise it on posts so the surge flows under it, grow a dune with plants to slow the waves, and mark the way out. Then take a photo and submit it to Canvas.\n\n[ON SCREEN: Storm plan on a budget]\nNo headset today? You’re on the town council with seven coins. Pick the fixes that cover every storm problem without going over budget. Watch out for the giant seawall. Either way, press Listen for June.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'part3', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')

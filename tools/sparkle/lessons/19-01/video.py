@@ -44,6 +44,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': 'Case closed! The High ramp gets the most hay, because faster cars carry more energy.\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and your checkered flag goes into your Field Notebook.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Bonus tool]\nWant more? Try the radar gun at the very end.\n\n[ON SCREEN: Next time]\nNext time, a fair test at Dune Hill. Press Listen for Sam’s last word.'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR activity · Build the Energy Ramp', 'length': '40–50 s', 'want': False, 'slug': 'g4sci-19-1-vr', 'parts': [
+    {'label': '🥽 Your mission', 'tag': 'VR FIELD MISSION', 'title': 'Build the energy ramp', 'col': C_CASE, 'rows': [['1️⃣', 'Low ramp — 1 block high'], ['2️⃣', 'Middle ramp — 2 blocks high'], ['3️⃣', 'High ramp — 3 blocks high']]},
+    {'label': '📸 Turn it in', 'tag': 'ON CANVAS', 'title': 'Photo of all three ramps', 'col': C_GREEN, 'body': 'Snap your three ramps in a row and submit it to the 19.01 VR assignment.'}],
+    'script': '(Tip one hand up like a ramp.) Derby day! Head to Mars Crater and build me three ramps.\n\n[ON SCREEN: Your mission]\nMake a Low ramp on one block, a Middle ramp on two, and a High ramp on three. Put the same Soccer Ball at the top of each and a little stack of blocks at the bottom. Roll them one at a time.\n\n[ON SCREEN: Turn it in]\nSay which start knocks the blocks farthest and why — higher start, faster ball, more motion energy. Then take one photo of all three ramps and submit it. No headset today? Plan my hay bales on the page instead.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'part3', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')

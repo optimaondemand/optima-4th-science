@@ -37,6 +37,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': '[ON SCREEN: A real lightning rod]\nCase closed! Your evidence got the pier its lightning rod, just like this one.\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and the approved work order goes in your Field Notebook.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Next week]\nNext week, things start crashing! Press Listen for Sam’s last word.'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR activity · Build the Evidence Table', 'length': '40–50 s', 'want': False, 'slug': 'g4sci-20-2-vr', 'parts': [
+    {'label': '🥽 Your mission', 'tag': 'VR FIELD MISSION', 'title': 'Build the evidence table', 'col': C_CASE, 'rows': [['🌡️', 'Heat → Fire Pit + Thermometer'], ['🔊', 'Sound → a Drum (rice jumps)'], ['💡', 'Electricity → Bulb + Battery + light meter']]},
+    {'label': '📸 Turn it in', 'tag': 'ON CANVAS', 'title': 'Photo of all three stations', 'col': C_GREEN, 'body': 'Snap your three measuring stations and submit it to the 20.02 VR assignment.'}],
+    'script': '(Tap a finger like reading a gauge.) Councilor Ruiz doesn’t believe energy moves — she wants numbers she can check. Let’s give her proof.\n\n[ON SCREEN: Your mission]\nGo to the Optima Centum Gallery and build an evidence table: a fire pit and thermometer for heat, a drum for sound, and a bulb with a battery and a light meter for electricity.\n\n[ON SCREEN: Turn it in]\nWalk to each station and say the reading that proves the energy moved — the thermometer goes up, the rice jumps higher, the meter reads high then zero. Then take one photo and submit it. No headset today? Play What Do the Numbers Prove on the page instead.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')
