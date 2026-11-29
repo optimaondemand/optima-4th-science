@@ -40,6 +40,10 @@ S['closing'] = {'label': 'Case closed', 'length': '30–40 s', 'want': True, 'pa
     'script': '(Flash a light twice.) Two flashes: case closed!\n\n[ON SCREEN: Your specimen]\nFinish your checklist, and a judge’s signal flashlight goes into your Field Notebook.\n\n[ON SCREEN: Confetti]\n\n[ON SCREEN: Next lesson]\nNext time we start something new: matter, the stuff everything is made of. See you then!'}
 S['quiz'] = {'label': 'Self-Check', 'length': '15–20 s', 'want': False, 'parts': [],
     'script': 'Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again.'}
+S['vr'] = {'label': 'VR activity · Set Up the Signal Stations', 'length': '40–50 s', 'want': False, 'slug': 'g4sci-26-2-vr', 'parts': [
+    {'label': '🥅 Your mission', 'tag': 'VR FIELD MISSION', 'title': 'Set up the signal stations', 'col': C_CASE, 'rows': [['🔦', 'Two stations across the water + a flashlight'], ['🔑', 'Same code key on both sides'], ['🧪', 'Every message clearly different — test it']]},
+    {'label': '📸 Turn it in', 'tag': 'ON CANVAS', 'title': 'Photo of both stations + the code', 'col': C_GREEN, 'body': 'Snap both signal stations and the code key, then submit it to the 26.02 VR assignment.'}],
+    'script': 'It’s Dr. Priya Nair. The Duck Derby now bends the long way around a dark marsh, and on race night the judge can’t hear the starter over the waterfall — and no rope crosses the water. So they need a signal that can. Light can carry a code across the bend.\n\n[ON SCREEN: Your mission]\nGo to the shore and set up two stations facing each other, each with the same code key, and a flashlight to send it. Make every message look clearly different.\n\n[ON SCREEN: Turn it in]\nSay why it works — both sides share the key, and no two messages look alike, so the judge can’t mix them up. Take a photo and submit it. No headset today? Build a clear code on the page instead.'}
 V = {'slots': S, 'pics': pics, 'other': ['vocab', 'lesson', 'partb', 'partc']}
 json.dump(V, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('video.json written')

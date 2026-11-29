@@ -251,6 +251,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Set Up the Signal Stations",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-26-2-vr",
+   "parts": [
+    {
+     "label": "🥅 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Set up the signal stations",
+     "col": "#7A5BB5",
+     "rows": [
+      [
+       "🔦",
+       "Two stations across the water + a flashlight"
+      ],
+      [
+       "🔑",
+       "Same code key on both sides"
+      ],
+      [
+       "🧪",
+       "Every message clearly different — test it"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of both stations + the code",
+     "col": "#2F7A55",
+     "body": "Snap both signal stations and the code key, then submit it to the 26.02 VR assignment."
+    }
+   ],
+   "script": "It’s Dr. Priya Nair. The Duck Derby now bends the long way around a dark marsh, and on race night the judge can’t hear the starter over the waterfall — and no rope crosses the water. So they need a signal that can. Light can carry a code across the bend.\n\n[ON SCREEN: Your mission]\nGo to the shore and set up two stations facing each other, each with the same code key, and a flashlight to send it. Make every message look clearly different.\n\n[ON SCREEN: Turn it in]\nSay why it works — both sides share the key, and no two messages look alike, so the judge can’t mix them up. Take a photo and submit it. No headset today? Build a clear code on the page instead."
   }
  },
  "pics": {
