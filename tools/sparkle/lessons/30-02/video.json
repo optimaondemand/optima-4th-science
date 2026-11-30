@@ -270,6 +270,42 @@
    "want": false,
    "parts": [],
    "script": "Quick check: three questions, one at a time. It’s not graded. If you miss one, read the hint and try again."
+  },
+  "vr": {
+   "label": "VR activity · Build the Amazing Chemistry Exhibit",
+   "length": "40–50 s",
+   "want": false,
+   "slug": "g4sci-30-2-vr",
+   "parts": [
+    {
+     "label": "🥅 Your mission",
+     "tag": "VR FIELD MISSION",
+     "title": "Build the Amazing Chemistry exhibit",
+     "col": "#7A5BB5",
+     "rows": [
+      [
+       "🔗",
+       "Rust, toasted marshmallow, fizz — the new substances"
+      ],
+      [
+       "🕯️",
+       "A melted candle — only a new shape"
+      ],
+      [
+       "🎀",
+       "Award the ribbon + name the evidence"
+      ]
+     ]
+    },
+    {
+     "label": "📸 Turn it in",
+     "tag": "ON CANVAS",
+     "title": "Photo of the exhibit + ribbon sign",
+     "col": "#2F7A55",
+     "body": "Snap the three new-substance entries with the Amazing Chemistry ribbon and the evidence, then submit it to the 30.02 VR assignment."
+    }
+   ],
+   "script": "It’s Dr. Priya Nair. We saved the art show — the melted crayons were only a physical change. But Sunshine Freight says other entries truly became new materials in that hot truck, and the judge has one Amazing Chemistry ribbon to give.\n\n[ON SCREEN: Your mission]\nGo to the National Library and build the exhibit: a rusted nail, a toasted marshmallow and a fizzing beaker, plus a melted candle. Say which ones made a new substance and the evidence — a new color, a brown char, a new gas you can’t undo.\n\n[ON SCREEN: Turn it in]\nPut the ribbon by the three chemical changes, take a photo and submit it. No headset today? Try the undo test on the page instead — and that’s the last case of the year!"
   }
  },
  "pics": {},
