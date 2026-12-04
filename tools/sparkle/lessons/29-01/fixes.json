@@ -309,5 +309,10 @@
   "why": "closing: no dash",
   "old": "We're heading into the final stretch of the year — next lesson, you'll use property evidence to IDENTIFY mystery materials like a real detective.",
   "new": "Next lesson, you’ll use property evidence to IDENTIFY mystery materials like a real detective."
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

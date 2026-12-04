@@ -358,5 +358,10 @@
   "old": "<p><strong>Nicely done\\.</strong> You can now explain that a <span class=\\\"vtip\\\">physical change.*?Get ready for our finale!</p>",
   "new": "<p><strong>Nicely done.</strong> You can now explain that a physical change can be undone or not, and that the material stays the same either way. One lesson left in the year, and it is the big one: chemical changes, where the material really does become something new.</p>",
   "regex": true
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

@@ -265,5 +265,10 @@
   "old": "ngineering — Improve a Resource Solution</div>\n  <div class=\"footer-line3\">&copy",
   "new": "ngineering — Improve a Resource Solution &middot; CPALMS SC.4.E.6.6, SC.4.L.17.4, SC.4.N.1.8</div>\n  <div class=\"footer-line3\">&copy",
   "why": "absorbed: page edited outside the kit"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

@@ -302,5 +302,10 @@
   "why": "closing: shorter; tells what next lesson does",
   "old": "Next lesson, you'll run a real systematic test on a bunch of materials and back up your findings with data.",
   "new": "Next lesson: a real fair test, with a data table to prove which materials are magnetic."
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

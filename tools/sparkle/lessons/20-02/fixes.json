@@ -228,5 +228,10 @@
   "old": " Investigation — Observing Energy Moving</div>\n  <div class=\"footer-line3\">&copy",
   "new": " Investigation — Observing Energy Moving &middot; CPALMS SC.4.N.1.1, SC.4.P.10.1</div>\n  <div class=\"footer-line3\">&copy",
   "why": "absorbed: page edited outside the kit"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

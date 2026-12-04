@@ -326,5 +326,10 @@
   "why": "lean trim approved by Bethany, 11 Nov 2026 (reading only)",
   "old": " Some real studies run THOUSANDS of trials.</p>",
   "new": "</p>"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

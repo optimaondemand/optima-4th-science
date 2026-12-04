@@ -333,5 +333,10 @@
   "why": "closing: no dash",
   "old": "You've just done what real scientists, archaeologists, and detectives do — collected",
   "new": "You did what real scientists and detectives do. You collected"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

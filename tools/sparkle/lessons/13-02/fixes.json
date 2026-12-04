@@ -257,5 +257,10 @@
   "old": "ence: Circle of Life</div>\n  <div class=",
   "new": "ence: Circle of Life &middot; CPALMS SC.4.L.16.1, SC.4.L.16.2</div>\n  <div class=",
   "why": "absorbed: page edited outside the kit"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

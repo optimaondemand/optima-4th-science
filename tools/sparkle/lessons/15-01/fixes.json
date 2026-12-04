@@ -256,5 +256,10 @@
   "old": "ce: Renewable and Nonrenewable Resources</div>\n  <div class=\"footer-line3\">&copy",
   "new": "ce: Renewable and Nonrenewable Resources &middot; CPALMS SC.4.E.6.3</div>\n  <div class=\"footer-line3\">&copy",
   "why": "absorbed: page edited outside the kit"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

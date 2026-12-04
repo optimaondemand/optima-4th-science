@@ -271,5 +271,10 @@
   "old": "s — From Sun to Life</div>\n  <div class=",
   "new": "s — From Sun to Life &middot; CPALMS SC.4.L.17.2, SC.4.L.17.3</div>\n  <div class=",
   "why": "absorbed: page edited outside the kit"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

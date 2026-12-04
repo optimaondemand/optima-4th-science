@@ -269,5 +269,10 @@
   "old": "fe Science: Model — From Senses to Brain</div>\n  <div class=\"footer-line3\">&copy",
   "new": "fe Science: Model — From Senses to Brain &middot; CPALMS SC.4.N.3.1</div>\n  <div class=\"footer-line3\">&copy",
   "why": "absorbed: page edited outside the kit"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

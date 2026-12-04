@@ -1438,7 +1438,7 @@ function switchTab(id) {
     if (id === 'vocab') c.classList.remove('collapsed');
     else                c.classList.add('collapsed');
   });
-  window.scrollTo({top:0, behavior:'smooth'});
+  window.scrollTo({top:0, behavior:'smooth'}); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
 }
 
 // ── INTRO CARD TOGGLE ──

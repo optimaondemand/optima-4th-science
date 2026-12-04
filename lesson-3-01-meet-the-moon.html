@@ -1149,7 +1149,7 @@ function switchTab(id){
   document.querySelectorAll('.intro-2col .card').forEach(function(c){
     if(id==='vocab'){c.classList.remove('collapsed')}else{c.classList.add('collapsed')}
   });
-  window.scrollTo({top:0,behavior:'smooth'});
+  window.scrollTo({top:0,behavior:'smooth'}); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
 }
 
 // ── Checklist ──

@@ -259,5 +259,10 @@
   "old": "on — Why Faster Objects Have More Energy</div>\n  <div class=\"footer-line3\">&copy",
   "new": "on — Why Faster Objects Have More Energy &middot; CPALMS SC.4.N.1.1, SC.4.P.10.2, SC.4.P.12.2</div>\n  <div class=\"footer-line3\">&copy",
   "why": "absorbed: page edited outside the kit"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

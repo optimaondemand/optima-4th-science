@@ -327,5 +327,10 @@
   "why": "closing: next week",
   "old": "Next module brings physical and chemical changes — what happens when matter transforms.",
   "new": "Next week: mystery materials, and what happens when matter changes."
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]

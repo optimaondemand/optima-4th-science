@@ -321,5 +321,10 @@
   "old": "rn Resources &amp; Environmental Choices</div>\n  <div class=\"footer-line3\">&copy",
   "new": "rn Resources &amp; Environmental Choices &middot; CPALMS SC.4.E.6.3, SC.4.L.17.4</div>\n  <div class=\"footer-line3\">&copy",
   "why": "absorbed: page edited outside the kit"
+ },
+ {
+  "old": "havior: 'smooth' });\n}\n\n// ── Checklist ",
+  "new": "havior: 'smooth' }); try { document.body.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}\n}\n\n// ── Checklist ",
+  "why": "absorbed: page edited outside the kit"
  }
 ]
