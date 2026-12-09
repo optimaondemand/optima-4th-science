@@ -119,7 +119,7 @@
    "script": "(Hold an ice cube or a cold can.) My hand feels cold. Is cold moving into my hand?\n\n[ON SCREEN: Which way does heat go?]\nPick your arrow, then watch the thermometers. Press Listen."
   },
   "explore": {
-   "label": "Part 4 · storm watch (Clue 4)",
+   "label": "Part 3 · storm watch (Clue 4)",
    "length": "45–55 s",
    "want": true,
    "parts": [

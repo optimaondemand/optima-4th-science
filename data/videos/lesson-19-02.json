@@ -124,13 +124,13 @@
    "script": "[ON SCREEN: Dot plot drop]\nOne dot can fool you. Five dots make a pile. Run your trials, then find the middle of the pile. Press Listen."
   },
   "explore": {
-   "label": "Part 4 · data detective (Clue 4)",
+   "label": "Part 3 · data detective (Clue 4)",
    "length": "45–55 s",
    "want": true,
    "parts": [
     {
      "label": "🔎 Data detective",
-     "tag": "PART 4 GAME",
+     "tag": "PART 3 GAME",
      "title": "Find the odd number",
      "col": "#C8553D",
      "rows": [

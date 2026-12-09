@@ -131,13 +131,13 @@
    "script": "[ON SCREEN: Bumper cars]\nHave you ever ridden bumper cars? When you bump someone, do only THEY move? Or do you feel it too? Predict, crash, and read both speedometers. Press Listen."
   },
   "explore": {
-   "label": "Part 4 · the crash lab (Clue 4)",
+   "label": "Part 3 · the crash lab (Clue 4)",
    "length": "45–55 s",
    "want": true,
    "parts": [
     {
      "label": "🔥 The crash lab",
-     "tag": "PART 4 GAME",
+     "tag": "PART 3 GAME",
      "title": "Steel, rubber or clay?",
      "col": "#7A5BB5",
      "rows": [
